@@ -1,27 +1,27 @@
-| Fonctionnalité / Ressource                                     | Invité* | Membre* | Admin groupe* | Moderateur* | Admin* |
-|----------------------------------------------------------------|:-------:|:-------:|:-------------:|:-----------:|:------:|
+| Fonctionnalité / Ressource                                     | Invité (1) | Membre (1) | Admin groupe (1) | Moderateur (1) | Admin (1) |
+|----------------------------------------------------------------|:----------:|:----------:|:----------------:|:--------------:|:---------:|
 | ***GROUPES*** |
-| Accès à la liste des groupes                                   | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Sélectionner un groupe au statut "ouvert" 🌐                   | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Sélectionner un groupe au statut "privé"  🔐                   | ❌      | ✅      | ✅            | ✅          | ✅     |
-| Sélectionner un groupe au statut "privé" avec le secret 📱 (2) | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Rejoindre un groupe (3)                                        | ❌      | ✅      | ✅            | ✅          | ✅     |
-| Modfifier un groupe (nom / statut / etc.)                      | ❌      | ❌      | ✅            | ✅          | ✅     |
-| Validé un nouveau membre à rejoindre un groupe                 | ❌      | ❌      | ✅            | ✅          | ✅     |
-| Donner le rôle d'admin groupe à un membre du groupe (4)        | ❌      | ❌      | ✅            | ✅          | ✅     |
+| Accès à la liste des groupes                                   | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Sélectionner un groupe au statut "ouvert" 🌐                   | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Sélectionner un groupe au statut "privé"  🔐                   | ❌         | ✅         | ✅               | ✅             | ✅        |
+| Sélectionner un groupe au statut "privé" avec le secret 📱 (2) | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Rejoindre un groupe (3)                                        | ❌         | ✅         | ✅               | ✅             | ✅        |
+| Modfifier un groupe (nom / statut / etc.)                      | ❌         | ❌         | ✅               | ✅             | ✅        |
+| Validé un nouveau membre à rejoindre un groupe                 | ❌         | ❌         | ✅               | ✅             | ✅        |
+| Donner le rôle d'admin groupe à un membre du groupe (4)        | ❌         | ❌         | ✅               | ✅             | ✅        |
 | ***CHANTS*** |
-| Voir la liste des chants (5)                                   | ✅ (5)  | ✅      | ✅            | ✅          | ✅     |
-| Ajouter un chant                                               | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Modifier un chant non validé                                   | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Modifier un chant validé                                       | ❌      | ❌      | ❌            | ✅          | ✅     |
-| Laisser un message pour un chant validé                        | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Supprimer un chant non validé                                  | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Supprimer un chant validé                                      | ❌      | ❌      | ❌            | ✅          | ✅     |
+| Voir la liste des chants (5)                                   | ✅ (5)     | ✅         | ✅               | ✅             | ✅        |
+| Ajouter un chant                                               | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Modifier un chant non validé                                   | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Modifier un chant validé                                       | ❌         | ❌         | ❌               | ✅             | ✅        |
+| Laisser un message pour un chant validé                        | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Supprimer un chant non validé                                  | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Supprimer un chant validé                                      | ❌         | ❌         | ❌               | ✅             | ✅        |
 | ***ANIMATIONS*** |
-| Ajouter une animation (6)                                      | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Modifier une animation (6)                                     | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Supprimer une animation (6)                                    | ✅      | ✅      | ✅            | ✅          | ✅     |
-| Lancer une animation (6)                                       | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Ajouter une animation (6)                                      | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Modifier une animation (6)                                     | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Supprimer une animation (6)                                    | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Lancer une animation (6)                                       | ✅         | ✅         | ✅               | ✅             | ✅        |
 | ***MODERATION*** |
 | en construction |
 | ***ADMINISTRATION DU SITE*** |
