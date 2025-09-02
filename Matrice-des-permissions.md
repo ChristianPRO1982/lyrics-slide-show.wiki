@@ -78,6 +78,8 @@
 ## Cas d’usage (exemples)
 > invité : Il peut créer, modifier et supprimer des chants non "validés". Ces chants sont utilisables dans les animations normalement. Il peut sélectionner un groupe "ouvert" afin de manipuler les animations de ce groupes. Il peut créer, modifier et supprimer des animations de ce groupe.
 
-> membre : en construction
+> membre : il peut accéder à l'ensemble des chants et créer des groupes dont il est l'administrateur par défaut.
+
+> modérateur : il peut mettre des messages sur les pages principales du site (page d'accueil, page listant les groupes, les chants et les animations). Il gère la validation des chants. Enfin
 
 [retour ⬆️](#)
