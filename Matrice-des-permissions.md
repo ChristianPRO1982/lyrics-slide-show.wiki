@@ -3,8 +3,8 @@
 | ***GROUPES*** |
 | Accès à la liste des groupes | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Sélectionner un groupe au statut "ouvert" 🌐 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Sélectionner un groupe au statut "privé"  🔐 | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Sélectionner un groupe au statut "privé" avec le secret 📱 [(2)](#2-3-4-groupes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Sélectionner un groupe au statut "privé"  🔐 | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Rejoindre un groupe [(3)](#2-3-4-groupes) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Modfifier un groupe (nom / statut / etc.) | ❌ | ❌ | ✅ | ✅ | ✅ |
 | Validé un nouveau membre à rejoindre un groupe | ❌ | ❌ | ✅ | ✅ | ✅ |
@@ -13,9 +13,10 @@
 | Voir la liste des chants [(5)](#5-chants) | ✅ [(5)](#5-chants) | ✅ | ✅ | ✅ | ✅ |
 | Ajouter un chant | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Modifier un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Modifier un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Laisser un message pour un chant validé | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Supprimer un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Valider un chant (7) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Supprimer un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | ***ANIMATIONS*** |
 | Ajouter une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -23,9 +24,16 @@
 | Supprimer une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Lancer une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ***MODERATION*** |
-| en construction |
+| Modifier le message des modérateurs | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier la page d'accueil (8) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier la liste des artists | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier la liste des groupes de musique | ❌ | ❌ | ❌ | ✅ | ✅ |
 | ***ADMINISTRATION DU SITE*** |
-| en construction |
+| Modifier le message des administrateurs | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Modifier les paramètres du site (9) | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Administrer les membres du site | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Ajouter le rôle de modérateur à un membre | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Ajouter le rôle d'administrateur du site à un membre | ❌ | ❌ | ❌ | ❌ | ✅ |
 
 ## Légende
 > ✅ autorisé · ❌ interdit
