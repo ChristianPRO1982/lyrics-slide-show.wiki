@@ -1,40 +1,52 @@
-Légende : ✅ autorisé · ❌ interdit
+| Fonctionnalité / Ressource                                     | Invité* | Membre* | Admin groupe* | Moderateur* | Admin* |
+|----------------------------------------------------------------|:-------:|:-------:|:-------------:|:-----------:|:------:|
+| ***GROUPES*** |
+| Accès à la liste des groupes                                   | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Sélectionner un groupe au statut "ouvert" 🌐                   | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Sélectionner un groupe au statut "privé"  🔐                   | ❌      | ✅      | ✅            | ✅          | ✅     |
+| Sélectionner un groupe au statut "privé" avec le secret 📱 (2) | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Rejoindre un groupe (3)                                        | ❌      | ✅      | ✅            | ✅          | ✅     |
+| Modfifier un groupe (nom / statut / etc.)                      | ❌      | ❌      | ✅            | ✅          | ✅     |
+| Validé un nouveau membre à rejoindre un groupe                 | ❌      | ❌      | ✅            | ✅          | ✅     |
+| Donner le rôle d'admin groupe à un membre du groupe (4)        | ❌      | ❌      | ✅            | ✅          | ✅     |
+| ***CHANTS*** |
+| Voir la liste des chants (5)                                   | ✅ (5)  | ✅      | ✅            | ✅          | ✅     |
+| Ajouter un chant                                               | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Modifier un chant non validé                                   | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Modifier un chant validé                                       | ❌      | ❌      | ❌            | ✅          | ✅     |
+| Laisser un message pour un chant validé                        | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Supprimer un chant non validé                                  | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Supprimer un chant validé                                      | ❌      | ❌      | ❌            | ✅          | ✅     |
+| ***ANIMATIONS*** |
+| Ajouter une animation (6)                                      | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Modifier une animation (6)                                     | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Supprimer une animation (6)                                    | ✅      | ✅      | ✅            | ✅          | ✅     |
+| Lancer une animation (6)                                       | ✅      | ✅      | ✅            | ✅          | ✅     |
+| ***MODERATION*** |
+| en construction |
+| ***ADMINISTRATION DU SITE*** |
+| en construction |
 
-| Fonctionnalité / Ressource            | Guest | Member | Moderator | Admin |
-|---------------------------------------|:-----:|:------:|:---------:|:-----:|
-| Voir les pages publiques              |  ✅   |   ✅   |    ✅     |  ✅   |
-| Lire **toutes** les données           |  ❌   |   ✅   |    ✅     |  ✅   |
-| Créer du contenu                      |  ❌   |   ✅   |    ✅     |  ✅   |
-| Éditer son propre contenu             |  ❌   |   ✅   |    ✅     |  ✅   |
-| Éditer n’importe quel contenu         |  ❌   |   ❌   |    ✅     |  ✅   |
-| Supprimer son propre contenu          |  ❌   |   ✅   |    ✅     |  ✅   |
-| Supprimer n’importe quel contenu      |  ❌   |   ❌   |    ✅     |  ✅   |
-| Gérer les signalements / modérer      |  ❌   |   ❌   |    ✅     |  ✅   |
-| Accéder au tableau de **modération**  |  ❌   |   ❌   |    ✅     |  ✅   |
-| Accéder au tableau **admin**          |  ❌   |   ❌   |    ❌     |  ✅   |
-| Gérer les utilisateurs                |  ❌   |   ❌   |    ❌     |  ✅   |
-| Changer rôles / permissions           |  ❌   |   ❌   |    ❌     |  ✅   |
-| Gérer paramètres / secrets            |  ❌   |   ❌   |    ❌     |  ✅   |
-| Export de données (bulk/PII)          |  ❌   |   ❌   |    ✅     |  ✅   |
+## Légende
+> ✅ autorisé · ❌ interdit
 
-> Astuce : si besoin de nuances, ajoute une colonne **Notes** (ou des sous-lignes “own / any”).
+## (1) Rôles
+* Invité : Utilisateur du site non connecté
+* Membre : Utilisateur connecté
+- Admin groupe : L'adminsitrateur d'un groupe permet de gérer le statut du groupe et les membres du groupe.
+* Modérateur : Utilisateur connecté gérant la qualité des textes des chants.
+* Admini : (Administrateur) Utilisateur connecté gérant les droits des membres du site. De plus, il est modérateur.
 
-## 6) Cas d’usage (exemples)
-- Un **Member** peut supprimer **son** article mais pas celui d’un autre.  
-- Un **Moderator** peut masquer un contenu signalé et restaurer un contenu.  
-- Un **Admin** peut rétrograder/promouvoir un utilisateur et modifier les paramètres de sécurité.
+## Groupes
+* (2) Sélectionner un groupe "privé" avec le secret. Même si on est pas membre du groupe "fermé", le secret permet de le sélectionner et d'accéder aux animations du groupe. Ceci permet d'avoir moins de comptes pour utiliser un groupe et ses animations.
+* (3) Rejoindre un groupe : Rejoindre un groupe permet de voir toutes les animations du groupe si celui-ci n'est pas au statut "ouvert".
+* (4) Admin groupe : il peut y avoir plusieurs admin de groupe pour un même groupe. Au minimum, il doit y avoir un admin de groupe.
 
-## 7) Gouvernance & changements
-- **Owner** : `<équipe ou personne>` (valide les évolutions de rôles/permissions).  
-- **Process** : modification via PR ; revue par sécurité/produit ; changelog dans cette page.  
-- **Versionning** : `RBAC vX.Y` ; déprécier proprement les permissions (période de grâce, rollback).  
-- **Revues périodiques** : trimestrielle (#accès, #exports, comptes inactifs à privilèges).
+## Chants
+* (5) La liste des chants est limité pour les invités. Certains chants ne sont pas en accès libre.
 
-## 8) Liens utiles
-- Spécifications produit : `<lien>`  
-- Tests/QA des permissions : `<lien>`  
-- Tableau de bord d’audit (logs) : `<lien>`
+## Animations
+* (6) Pour pouvoir gérer une animation, il faut absolument avoir sélectionner un groupe sur la page des groupes. Il n'est pas nécessaire d'être membre du groupe ni d'être connecté car ces groupes peuvent être au statut "ouvert". De même, si l'on connait le secret d'un groupe "fermé", il n'est pas nécessaire d'être membre du groupe ni d'être connecté.
 
----
-
-*Dernière mise à jour : 31 août 2025*
+## Cas d’usage (exemples)
+- en construction
