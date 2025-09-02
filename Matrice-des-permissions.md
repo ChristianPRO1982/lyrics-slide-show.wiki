@@ -1,34 +1,3 @@
-# Contrôle d’accès par rôle — RBAC
-
-> Noms alternatifs possibles : **Matrice des permissions (RBAC)** · **Politique d’accès et rôles** · **Rôles, droits et visibilité des données**
-
-## 1) Objectif
-Définir clairement qui peut faire quoi (RBAC) sur le site et les règles transversales de sécurité et de visibilité des données.
-
-## 2) Glossaire
-- **Rôle** : profil d’utilisateur (ex. *Guest*, *Member*, *Moderator*, *Admin*).
-- **Permission / Capacité** : action autorisée sur une **ressource** (ex. *Read, Create, Update, Delete, Moderate, Configure*).
-- **Ressource** : l’objet de l’action (pages, contenus, utilisateurs, paramètres, exports…).
-- **Portée (scope)** : *own* vs *any* (ex. “éditer **son** contenu” vs “éditer **tout** contenu”).
-- **Classification de données** : *publique* / *interne* / *sensible* (PII, admin-only, etc.).
-
-## 3) Rôles
-- **Visiteur (Guest)** : non connecté. Lecture des pages publiques et de la plupart des contenus visibles. Aucune écriture.
-- **Membre (Member)** : connecté. Fonctionnalités additionnelles, et lecture étendue (voir matrice).
-- **Modérateur (Moderator)** : modération, édition globale des contenus. Pas d’administration système (rôles, secrets…).
-- **Administrateur (Admin)** : accès complet, y compris rôles, paramètres, sécurité.
-
-> 🔐 **Remarque sécurité** : “accès à toutes les données” pour les *Members* peut être risqué. Appliquer le **moindre privilège** et limiter l’accès aux seules données nécessaires.
-
-## 4) Règles transversales
-- **Moindre privilège** et séparation des rôles critiques.  
-- **Journalisation** des actions sensibles (modération, exports, paramètres).  
-- **Rate-limit** sur actions destructives ; confirmations (“Are you sure?”) pour les suppressions.  
-- **Masquage PII** pour les rôles non autorisés ; **exports** contrôlés et tracés.  
-- **Revue périodique** des permissions et des comptes à privilèges.
-
-## 5) Matrice des permissions
-
 Légende : ✅ autorisé · ❌ interdit
 
 | Fonctionnalité / Ressource            | Guest | Member | Moderator | Admin |
