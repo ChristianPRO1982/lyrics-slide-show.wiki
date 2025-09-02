@@ -45,39 +45,39 @@
 * Modérateur : Utilisateur connecté gérant la qualité des textes des chants.
 * Admini : (Administrateur) Utilisateur connecté gérant les droits des membres du site. De plus, il est modérateur.
 
-[retour ^](#)
+[retour, ⬆️](#)
 
 ## (2) (3) (4) Groupes
 * (2) Sélectionner un groupe "privé" avec le secret. Même si on est pas membre du groupe "fermé", le secret permet de le sélectionner et d'accéder aux animations du groupe. Ceci permet d'avoir moins de comptes pour utiliser un groupe et ses animations.
 * (3) Rejoindre un groupe : Rejoindre un groupe permet de voir toutes les animations du groupe si celui-ci n'est pas au statut "ouvert".
 * (4) Admin groupe : il peut y avoir plusieurs admin de groupe pour un même groupe. Au minimum, il doit y avoir un admin de groupe.
 
-[retour ^](#)
+[retour ⬆️](#)
 
 ## (5) (6) Chants
 * (5) La liste des chants est limité pour les invités. Certains chants ne sont pas en accès libre.
 * (6) Seul les modérateurs peuvent valider un chant ou enlever sa validation. Un chant validé devient une source sûr qui ne peut plus être modifiée sauf par un modérateur.
 
-[retour ^](#)
+[retour ⬆️](#)
 
 ## (7) Animations
 * (7) Pour pouvoir gérer une animation, il faut absolument avoir sélectionner un groupe sur la page des groupes. Il n'est pas nécessaire d'être membre du groupe ni d'être connecté car ces groupes peuvent être au statut "ouvert". De même, si l'on connait le secret d'un groupe "fermé", il n'est pas nécessaire d'être membre du groupe ni d'être connecté.
 
-[retour ^](#)
+[retour ⬆️](#)
 
 ## (8) Modération
 * (8) en construction.
 
-[retour ^](#)
+[retour ⬆️](#)
 
 ## (9) Admin
 * (9) en construction.
 
-[retour ^](#)
+[retour ⬆️](#)
 
 ## Cas d’usage (exemples)
 > invité : Il peut créer, modifier et supprimer des chants non "validés". Ces chants sont utilisables dans les animations normalement. Il peut sélectionner un groupe "ouvert" afin de manipuler les animations de ce groupes. Il peut créer, modifier et supprimer des animations de ce groupe.
 
 > membre : en construction
 
-[retour ^](#)
+[retour ⬆️](#)
