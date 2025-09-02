@@ -45,7 +45,7 @@
 * Modérateur : Utilisateur connecté gérant la qualité des textes des chants.
 * Admini : (Administrateur) Utilisateur connecté gérant les droits des membres du site. De plus, il est modérateur.
 
-[retour, ⬆️](#)
+[retour ⬆️](#)
 
 ## (2) (3) (4) Groupes
 * (2) Sélectionner un groupe "privé" avec le secret. Même si on est pas membre du groupe "fermé", le secret permet de le sélectionner et d'accéder aux animations du groupe. Ceci permet d'avoir moins de comptes pour utiliser un groupe et ses animations.
