@@ -66,7 +66,11 @@
 [retour ⬆️](#)
 
 ## (8) Modération
-* (8) en construction.
+* (8) Les modérateurs mettent à jour la page d'accueil du site. De plus, ils peuvent mettre un message en pop-up sur les pages principales du sites : 
+* page d'accueil
+* listes des groupes
+* listes des chants
+* Listes des animations 
 
 [retour ⬆️](#)
 
@@ -80,6 +84,6 @@
 
 > membre : il peut accéder à l'ensemble des chants et créer des groupes dont il est l'administrateur par défaut.
 
-> modérateur : il peut mettre des messages sur les pages principales du site (page d'accueil, page listant les groupes, les chants et les animations). Il gère la validation des chants. Enfin
+> modérateur : il peut mettre des messages sur les pages principales du site. Il gère la validation des chants. Enfin
 
 [retour ⬆️](#)
