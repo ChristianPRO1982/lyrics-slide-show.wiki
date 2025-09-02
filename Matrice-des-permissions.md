@@ -1,27 +1,27 @@
-| Fonctionnalité / Ressource                                     | Invité (1) | Membre (1) | Admin groupe (1) | Moderateur (1) | Admin (1) |
-|----------------------------------------------------------------|:----------:|:----------:|:----------------:|:--------------:|:---------:|
+| Fonctionnalité / Ressource | Invité [(1)](#1-rôles) | Membre [(1)](#1-rôles) | Admin groupe [(1)](#1-rôles) | Moderateur [(1)](#1-rôles) | Admin [(1)](#1-rôles) |
+|-|:-:|:-:|:-:|:-:|:-:|
 | ***GROUPES*** |
-| Accès à la liste des groupes                                   | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Sélectionner un groupe au statut "ouvert" 🌐                   | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Sélectionner un groupe au statut "privé"  🔐                   | ❌         | ✅         | ✅               | ✅             | ✅        |
-| Sélectionner un groupe au statut "privé" avec le secret 📱 (2) | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Rejoindre un groupe (3)                                        | ❌         | ✅         | ✅               | ✅             | ✅        |
-| Modfifier un groupe (nom / statut / etc.)                      | ❌         | ❌         | ✅               | ✅             | ✅        |
-| Validé un nouveau membre à rejoindre un groupe                 | ❌         | ❌         | ✅               | ✅             | ✅        |
-| Donner le rôle d'admin groupe à un membre du groupe (4)        | ❌         | ❌         | ✅               | ✅             | ✅        |
+| Accès à la liste des groupes | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Sélectionner un groupe au statut "ouvert" 🌐 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Sélectionner un groupe au statut "privé"  🔐 | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Sélectionner un groupe au statut "privé" avec le secret 📱 [(2)](#2-3-4-groupes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Rejoindre un groupe [(3)](#2-3-4-groupes) | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Modfifier un groupe (nom / statut / etc.) | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Validé un nouveau membre à rejoindre un groupe | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Donner le rôle d'admin groupe à un membre du groupe [(4)](#2-3-4-groupes) | ❌ | ❌ | ✅ | ✅ | ✅ |
 | ***CHANTS*** |
-| Voir la liste des chants (5)                                   | ✅ (5)     | ✅         | ✅               | ✅             | ✅        |
-| Ajouter un chant                                               | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Modifier un chant non validé                                   | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Modifier un chant validé                                       | ❌         | ❌         | ❌               | ✅             | ✅        |
-| Laisser un message pour un chant validé                        | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Supprimer un chant non validé                                  | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Supprimer un chant validé                                      | ❌         | ❌         | ❌               | ✅             | ✅        |
+| Voir la liste des chants [(5)](#5-chants) | ✅ [(5)](#5-chants) | ✅ | ✅ | ✅ | ✅ |
+| Ajouter un chant | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Modifier un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Modifier un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Laisser un message pour un chant validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Supprimer un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Supprimer un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | ***ANIMATIONS*** |
-| Ajouter une animation (6)                                      | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Modifier une animation (6)                                     | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Supprimer une animation (6)                                    | ✅         | ✅         | ✅               | ✅             | ✅        |
-| Lancer une animation (6)                                       | ✅         | ✅         | ✅               | ✅             | ✅        |
+| Ajouter une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Modifier une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Supprimer une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Lancer une animation [(6)](#6-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ***MODERATION*** |
 | en construction |
 | ***ADMINISTRATION DU SITE*** |
