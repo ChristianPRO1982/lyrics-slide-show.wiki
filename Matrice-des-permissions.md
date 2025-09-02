@@ -67,10 +67,10 @@
 
 ## (8) Modération
 * (8) Les modérateurs mettent à jour la page d'accueil du site. De plus, ils peuvent mettre un message en pop-up sur les pages principales du sites : 
-* page d'accueil
-* listes des groupes
-* listes des chants
-* Listes des animations 
+1. page d'accueil
+2. listes des groupes
+3. listes des chants
+4. Listes des animations 
 
 [retour ⬆️](#)
 
