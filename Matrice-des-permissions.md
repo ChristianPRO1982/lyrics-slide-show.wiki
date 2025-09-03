@@ -1,6 +1,8 @@
 | Fonctionnalité / Ressource | Invité [(1)](#1-rôles) | Membre [(1)](#1-rôles) | Admin groupe [(1)](#1-rôles) | Moderateur [(1)](#1-rôles) | Admin [(1)](#1-rôles) |
 |-|:-:|:-:|:-:|:-:|:-:|
+| |
 | ***GROUPES*** |
+| |
 | Accès à la liste des groupes | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Sélectionner un groupe au statut "ouvert" 🌐 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Sélectionner un groupe au statut "privé" avec le secret 📱 [(2)](#2-3-4-groupes) | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -9,7 +11,9 @@
 | Modfifier un groupe (nom / statut / etc.) | ❌ | ❌ | ✅ | ✅ | ✅ |
 | Validé un nouveau membre à rejoindre un groupe | ❌ | ❌ | ✅ | ✅ | ✅ |
 | Donner le rôle d'admin groupe à un membre du groupe [(4)](#2-3-4-groupes) | ❌ | ❌ | ✅ | ✅ | ✅ |
+| |
 | ***CHANTS*** |
+| |
 | Voir la liste des chants [(5)](#5-6-chants) | ✅ [(5)](#5-6-chants) | ✅ | ✅ | ✅ | ✅ |
 | Ajouter un chant | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Modifier un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -18,17 +22,25 @@
 | Valider un chant [(6)](#5-6-chants) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Modifier un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Supprimer un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
+| |
 | ***ANIMATIONS*** |
+| |
 | Ajouter une animation [(7)](#7-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Modifier une animation [(7)](#7-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Supprimer une animation [(7)](#7-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Lancer une animation [(7)](#7-animations) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| |
 | ***MODERATION*** |
+| |
 | Modifier le message des modérateurs | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Modifier la page d'accueil [(8)](#8-modération) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Modifier la liste des artists | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Modifier la liste des groupes de musique | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier la liste des préfixes de couplet "comme un refrain" | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Modifier la liste des tags pour les chants | ❌ | ❌ | ❌ | ✅ | ✅ |
+| |
 | ***ADMINISTRATION DU SITE*** |
+| |
 | Modifier le message des administrateurs | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Modifier les paramètres du site [(9)](#9-admin) | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Administrer les membres du site | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -75,7 +87,7 @@
 [retour ⬆️](#)
 
 ## (9) Admin
-* (9) en construction.
+* (9) Les administrateur peuvent ajouter un message qui affichera une popup sur toutes les pages. Cette option est utilisée lors de grave problème rencontré sur le site ou pour indiquer une maintenance à venir empêchant l'utilisation du site.
 
 [retour ⬆️](#)
 
@@ -84,6 +96,8 @@
 
 > membre : il peut accéder à l'ensemble des chants et créer des groupes dont il est l'administrateur par défaut.
 
-> modérateur : il peut mettre des messages sur les pages principales du site. Il gère la validation des chants. Enfin
+> modérateur : il peut mettre des messages sur les pages principales du site. Il gère la validation des chants. Enfin, c'est le modérateur qui met à jour les listes suivantes : artistes / groupes de musique / préfixes de couplet / tags
+
+> administrateur : il permet de gérer les comptes du site et de donner les droits de modération ou d'admin à un membre.
 
 [retour ⬆️](#)
