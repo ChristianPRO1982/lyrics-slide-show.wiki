@@ -7,7 +7,7 @@ Parfait pour une soirée louange, une animation musicale ou un concert improvis�
 Tu te concentres sur la musique, pas sur la mise en page. Le texte est net, lisible de loin, et tes enchaînements restent fluides.
 Fini les bricolages sur PowerPoint, Google Slides ou Canva : ici tout est pensé pour chanter, pas pour faire des diapos.
 
-Commen## t ça marche ?
+## Comment ça marche ?
 > 1️⃣ Colle tes paroles ou écris-les directement.
 
 > 2️⃣ Structure en couplets, refrains et ponts en un clin d’œil.
