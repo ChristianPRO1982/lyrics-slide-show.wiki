@@ -1,4 +1,4 @@
-Que veux-tu faire ?
+Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Matrice-des-permissions))
 ### Groupe
 1. [Sélectionner un groupe](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/S%C3%A9lectionner-un-groupe)
 2. [créer un groupe](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Cr%C3%A9er-un-groupe)
