@@ -33,7 +33,7 @@ Cette option a une influence sur les tags ci-dessous. Elle indique comment les g
 Une logique par "OU" (par défaut) fera que la recherche cherchera n'importe quel tag du groupe. Une logique par "ET", alors la recherche affichera des chants qui sont tagués avec tous les tags du groupe choisis.
 > **Attention :** les groupes de tags sont indépendants les uns des autres. La logique de "OU" et de "ET" n'est valable qu'à l'intérieur d'un groupe de tag.
 
-> **Exemple :** Une recherche avec une logique de "OU" avec les genres "loujea", "piok", le groupe "Jamboree", l'artiste "Grégoire" et l'artiste "Jean-Jacques Goldman" affichera donc tous les chants ainsi : 
-> 1. les chants sont tagués en genre soit "loujea", soit "piok", soit les deux à la fois
+> **Exemple :** Une recherche avec une logique de "OU" avec les genres "variété française", "promesse", "SGDF", le groupe "Jamboree", l'artiste "Grégoire" et l'artiste "Jean-Jacques Goldman" affichera donc tous les chants ainsi : 
+> 1. les chants sont tagués en genre soit "variété française", soit "promesse", soit "SGDF", soit deux à la fois, soir les trois à la fois
 > 2. **ET** les chants sont tous tagués "groupe de musique" : "Jamboree"
 > 3. **ET** les chants sont tagués "artiste" soit "Grégoire", soit "Jean-Jacques Goldman", soit les deux à la fois
