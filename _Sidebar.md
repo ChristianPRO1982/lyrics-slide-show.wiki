@@ -8,7 +8,7 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 ### Chants
 1. [Rechercher un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Rechercher-un-chant)
 2. [Créer un nouveau chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Cr%C3%A9er-un-nouveau-chant)
-3. [text](url)
+3. [Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-une-correction-sur-un-chant)
 4. [Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
 5. [Modifier un chant - métadonnées](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant-%E2%80%90-m%C3%A9tadonn%C3%A9es)
 6. [Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
