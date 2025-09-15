@@ -26,9 +26,9 @@ Ces deux cases à cocher imposent que tous les chants affichés ont soit été v
 
 ### "Logique par : OU  ET"
 Cette option a une influence sur les tags ci-dessous. Elle indique comment les groupes de tags seront traités. Il existe trois groupes de tags : 
-1. les genres
-2. les groupes de musique
-3. les artistes
+1. les genres : 🎼
+2. les groupes de musique : 👥
+3. les artistes : 👤
 
 Une logique par "OU" (par défaut) fera que la recherche cherchera n'importe quel tag du groupe. Une logique par "ET", alors la recherche affichera des chants qui sont tagués avec tous les tags du groupe choisis.
 > **Attention :** les groupes de tags sont indépendants les uns des autres. La logique de "OU" et de "ET" n'est valable qu'à l'intérieur d'un groupe de tag.
