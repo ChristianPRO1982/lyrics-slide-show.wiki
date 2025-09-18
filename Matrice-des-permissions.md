@@ -16,9 +16,9 @@
 | |
 | Voir la liste des chants [(5)](#5-6-chants) | ✅ [(5)](#5-6-chants) | ✅ | ✅ | ✅ | ✅ |
 | Ajouter un chant | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Modifier un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Modifier un chant non validé | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Laisser un message pour un chant validé | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Supprimer un chant non validé | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Supprimer un chant non validé | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Valider un chant [(6)](#5-6-chants) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Modifier un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Supprimer un chant validé | ❌ | ❌ | ❌ | ✅ | ✅ |
