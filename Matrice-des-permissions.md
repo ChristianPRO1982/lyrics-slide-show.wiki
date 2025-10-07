@@ -15,7 +15,7 @@
 | ***CHANTS*** |
 | |
 | Voir la liste des chants [(5)](#5-6-chants) | ✅ [(5)](#5-6-chants) | ✅ | ✅ | ✅ | ✅ |
-| Ajouter un chant | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ajouter un chant | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Modifier un chant non validé | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Laisser un message pour un chant validé | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Supprimer un chant non validé | ❌ | ✅ | ✅ | ✅ | ✅ |
