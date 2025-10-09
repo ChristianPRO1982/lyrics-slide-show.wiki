@@ -17,3 +17,4 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 
 ### Connexion
 [Pourquoi se connecter](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Connexion)
+[Connexion - déconnexion](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Connexion---d%C3%A9connexion)
