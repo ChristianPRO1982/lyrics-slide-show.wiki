@@ -21,6 +21,9 @@ La suppression d'un token est définitif et il faut en générer un nouveau pour
 ### Cas d'un groupe fermé sans token
 Dans ce cas, seul les membres du groupes peuvent le sélectionner et utiliser ses animations.
 
+## Supprimer un groupe
+Plus d'information ici : [Supprimer un groupe](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-groupe)
+
 # Ce que tu peux faire en tant simple membre du site
 * Demander à rejoindre le groupe : utile pour sélectionner un groupe fermé afin de voir les animations associées au groupe.
 * Sélectionner un groupe ouvert.
