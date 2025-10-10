@@ -1,7 +1,10 @@
 # Habilitation
-Il faut être connecté pour modifier un chant et les chants validés "✔️" ne peuvent être modifiés et supprimés uniquement par les modérateurs.
+Il faut avec sélectionner un groupe avant de pouvoir créer/modifier/supprimer/utiliser une animation.
+> Les animations sont toujours liées à un et un seul groupe.
 
 # Comment faire ?
-Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
+1. [Sélectionner un groupe](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/S%C3%A9lectionner-un-groupe)
+2. Rechercher ou créer une animation. Si elle n'apparait pas, utiliser le lien "Afficher les anciennes animations". Si elle n'apparait toujours c'est qu'elle a été supprimée.
+> Les suppressions sont définitives.
 
-Cliques sur le bouton "Modifier" sur la page du chant ou se trouvant dans l'encadrer du chant dans la page de recherche.
+> **Le fonctionnement est trop complexe pour faire un tuto écrit ici. Des vidéos tuto YouTube sont disponibles pour ça !**
