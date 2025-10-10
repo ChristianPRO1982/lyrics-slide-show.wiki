@@ -27,4 +27,12 @@ Recherches ton chant. Tu trouveras déjà plusieurs informations avant même d'o
 Il existe trois blocs dans cette page.
 
 ### Bloc principal
-Au centre sur les pc et en haut de page sur les tablettes et smartphones. Il permet
+Au centre sur les pc et en haut de page sur les tablettes et smartphones. Il affiche le texte complet du chant avec tous les refrains répétés, les ponts, etc.
+
+### Bloc action
+A gauche sur les pc ou afficher après le bloc principal sur les smartphones. Il affiche toutes les actions permises : modification / affichage pour smartphone / etc.
+
+On y retrouve aussi les liens externes documentant ce chant comme les sites permettant d'acheter les partitions.
+
+### Bloc description
+A droite sur les pc ou afficher après le bloc action sur les smartphones. Il affiche les tags et la description du chant.
