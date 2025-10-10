@@ -16,8 +16,15 @@ Recherches ton chant. Tu trouveras déjà plusieurs informations avant même d'o
 * Titre du chant : ce premier lien permet d'aller sur la page du chant.
 * Description ⓘ : ce lien n'ouvre pas de page mais une zone de texte affichant la description du chant.
 * Modifier : voir 
-* Supprimer : voir 
-* Contacter les modérateurs : voir
+[Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
+* Supprimer : voir [Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
+* Contacter les modérateurs : voir [Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)
 * 📱 : ce lien affiche le texte du chant pour une lecture sur smartphone la plus agréable possible.
 * 🖨️💯 : ce lien, d'impression ou de copier/coller, affiche le texte du chant avec le refrain entre les couplets tel qu'il sera chanté.
 * 🖨️1️⃣ : ce lien, d'impression ou de copier/coller, affiche le texte du chant avec un refrain seul refrain afin de permettre de le coller sur une feuille de chant.
+
+## Page d'affichage d'un chant
+Il existe trois blocs dans cette page.
+
+### Bloc principal
+Au centre sur les pc et en haut de page sur les tablettes et smartphones. Il permet
