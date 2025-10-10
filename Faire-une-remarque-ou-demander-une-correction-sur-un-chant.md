@@ -1,8 +1,8 @@
-# Statut d'un chant
-Un chant peut être à différent statut : 
-1. non validé (pas d'émoji)
-2. validé : ✔️
-3. validé avec remarques : ✔️⁉️
+# Statuts des chants
+1. non validé (pas d'émoji) > peut être modifié par tout le monde
+2. validé : ✔️ > peut être modifié par uniquement par les modérateurs
+3. validé avec remarques : ✔️⁉️ > peut être modifié par uniquement par les modérateurs
+* Chant sous licence : 📄 > ce n'est pas réellement un statut. Ce sont les chants avec droits d'auteur n'étant pas en accès libre.
 
 ## Statut non validé
 Ce statut indique que le chant peut être modifié par tout le monde même des personnes non connecté
