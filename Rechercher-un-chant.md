@@ -1,3 +1,9 @@
+# Statuts des chants
+1. non validé (pas d'émoji) > peut être modifié par tout le monde
+2. validé : ✔️ > peut être modifié par uniquement par les modérateurs
+3. validé avec remarques : ✔️⁉️ > peut être modifié par uniquement par les modérateurs
+* Chant sous licence : 📄 > ce n'est pas réellement un statut. Ce sont les chants avec droits d'auteur n'étant pas en accès libre.
+
 # Invité ou membre du site ?
 ## Invité (non connecté au site)
 > 🔓 Si tu n'es pas connecté au site, seul la recherche simple est disponible. Elle permet de recherche uniquement dans le titre et le sous-titre des chants. Il existe aussi une restriction sur certain chant qui ne peuvent pas être affichés si tu n'es pas connecté.
