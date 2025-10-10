@@ -37,5 +37,3 @@ Une logique par "OU" (par défaut) fera que la recherche cherchera n'importe que
 > 1. les chants sont tagués en genre soit "variété française", soit "promesse", soit "SGDF", soit deux à la fois, soir les trois à la fois
 > 2. **ET** les chants sont tous tagués "groupe de musique" : "Jamboree"
 > 3. **ET** les chants sont tagués "artiste" soit "Grégoire", soit "Jean-Jacques Goldman", soit les deux à la fois
-
-🎼 : Genre / 👥 : Groupe / 👤 : Artiste
