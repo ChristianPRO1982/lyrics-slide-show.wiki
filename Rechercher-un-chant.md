@@ -1,30 +1,30 @@
-# EN CONSTRUCTION
-
 # Invité ou membre du site ?
-> Si tu n'es pas connecté au site, seul la recherche simple est disponible. Elle permet de recherche uniquement dans le titre et le sous-titre des chants. Il existe aussi une restriction sur certain chant qui ne peuvent pas être affichés si tu n'es pas connecté.
+## Invité (non connecté au site)
+> 🔓 Si tu n'es pas connecté au site, seul la recherche simple est disponible. Elle permet de recherche uniquement dans le titre et le sous-titre des chants. Il existe aussi une restriction sur certain chant qui ne peuvent pas être affichés si tu n'es pas connecté.
 
-> Les membres du site ont accès à tous les chants. Ils peuvent, de plus, faire des recherches avancées et les sauvegarder.
+## Membre du site (connecté)
+> 🔒 Les membres du site ont accès à tous les chants. Ils peuvent, de plus, faire des recherches avancées et les sauvegarder.
 
 ## Recherche simple
-Elle permet de rechercher dans le titre et le sous-titre des chants. Les mots tapés sont recherchés dans le même ordre dans le titre + le sous-titre.
+Elle permet de rechercher dans le titre et le sous-titre des chants. Les mots tapés sont recherchés dans le même ordre dans le titre + le sous-titre. Attention, la recherche est **sensible aux accents**.
 
 ## Recherche avancée
-En tant que membre du site peuvent, et en plus d'utiliser la recherche simple, tu peux utiliser la recherche avancée. Celle-ci est automatiquement sauvegardée à chaque fois que tu utilises le bouton "sauvegarder et rechercher".
+En tant que membre du site, et en plus d'utiliser la recherche simple, tu peux utiliser la recherche avancée. Celle-ci est automatiquement sauvegardée à chaque fois que tu utilises le bouton "sauvegarder et rechercher". Lorsque que tu cliques sur ce bouton, la recherche avancée est lancée.
 
-Sans autre option, la recherche est la même que la recherche simple. Mais tu as accès à plusieurs options : 
+Sans autre option, la recherche est la même que la recherche simple mais elle n'est pas **sensible aux accents**. Mais tu as accès à plusieurs options : 
 
-### "Recherche dans les descriptions et le texte des chants"
+### 1. "Recherche dans les descriptions et le texte des chants"
 En cochant cette case, tu augmentes le champ de recherche aux descriptions des chants ainsi qu'aux couplets et refrains des chants.
-> Note : les mots sont toujours rechercher dans l'ordre indiquer dans le champ de recherche. Ceci s'applique pour le titre + sous-titre (les deux sont concaténés), la description d'un chant, un couplet ou le refrain.
+> Note : les mots sont toujours rechercher dans l'ordre indiquer dans le champ de recherche. Ceci s'applique pour le titre + sous-titre (les deux sont concaténés), la description d'un chant, un couplet ou le refrain individuellement.
 
-## lien "Recherche avancée"
+## 2. lien "Recherche avancée"
 En cliquant sur ce lien, d'autres options apparaissent.
 
-### "Chant validé" / "Chant non validé"
+### 2.1. "Chant validé" / "Chant non validé"
 Ces deux cases à cocher imposent que tous les chants affichés ont soit été validés par un modérateur soit ils n'ont pas encore été validés par un modérateur.
-> Il n'est pas possible de sélectionner les deux options en même temps.
+> Tu ne peux pas sélectionner les deux options en même temps, ça n'a pas de sens.
 
-### "Logique par : OU  ET"
+### 2.2. "Logique par : OU  ET"
 Cette option a une influence sur les tags ci-dessous. Elle indique comment les groupes de tags seront traités. Il existe trois groupes de tags : 
 1. 🎼 : les genres
 2. 👥 : les groupes de musique
