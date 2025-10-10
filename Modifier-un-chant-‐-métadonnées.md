@@ -4,7 +4,7 @@ Il faut être connecté pour modifier un chant et les chants validés "✔️" n
 # Comment faire ?
 Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
 
-1. Cliques sur le bouton "Modifier" sur la page du chant ou se trouvant dans l'encadrer du chant dans la page de recherche.
+1. Cliques sur le lien "Modifier" sur la page du chant ou sur celui se trouvant dans l'encadrer du chant dans la page de recherche.
 2. Cliques sur le liens dans les actions "Métadonnées".
 
 ## Actions possibles
