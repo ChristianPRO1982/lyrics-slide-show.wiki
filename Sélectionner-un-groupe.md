@@ -1,6 +1,8 @@
 # Objectif
 Sélectionner un groupe est indispensable pour créer, modifier, supprimer et utiliser une animation. Il n'est pas nécessaire d'être un membre du site et d'être connecté.
 
+Après avoir sélectionner un groupe, le nom du groupe doit être indiqué sur la page. Si le message "Aucun groupe sélectionné" apparait alors tu ne peux pas utiliser la partie "Animations" du site.
+
 ## Groupes ouverts
 Les groupes ouverts peuvent être sélectionnés sans que l'utilisateur soit connecté au site. C'est très pratique si on ne veux pas donner ses informations personnelles. Cependant c'est la porte ouvertes à toutes les fenêtres.
 > Il est conseillé d'être connecté et de sélectionner un groupe fermé.
