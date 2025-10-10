@@ -13,8 +13,3 @@ Le formulaire te demanderas seulement le titre et le sous-titre. Ce dernier peut
 
 > En cas de réussite de création d'un nouveau chant, il n'y a pas de message de validation mais la recherche est adaptée pour afficher les chants avec des titres très proches.
 Tu pourras alors cliquer dessus pour le modifier.
-
-📄 : Chant sous licence
-📱 : Smartphone view
-🖨️💯: Impression du chant - avec un refrain entre chaque couplet
-🖨️1️⃣ : Impression du chant - avec un seul refrain
