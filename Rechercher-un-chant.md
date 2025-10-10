@@ -1,10 +1,13 @@
+# Habilitation
+Tout le monde peut recherche un chant peu importe leur statut. Seul les chants sous licence "📄" ne peuvent pas être affichés.
+
 ## Statuts des chants
 1. non validé (pas d'émoji) > peut être modifié par tout le monde
 2. validé : ✔️ > peut être modifié par uniquement par les modérateurs
 3. validé avec remarques : ✔️⁉️ > peut être modifié par uniquement par les modérateurs
 * Chant sous licence : 📄 > ce n'est pas réellement un statut. Ce sont les chants avec droits d'auteur n'étant pas en accès libre.
 
-## Comment faire ?
+# Comment faire ?
 Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
 
 Dans la partie de droite pour les PC ou en pied de page pour les tablettes et smartphones, tu trouveras un formulaire pour rechercher un chant.
