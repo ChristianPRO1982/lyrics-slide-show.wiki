@@ -4,6 +4,6 @@ Il faut être connecté pour supprimer un chant et les chants validés "✔️" 
 # Comment faire ?
 Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
 
-Cliques sur le bouton "Supprimer" sur la page du chant ou sur celui se trouvant dans l'encadrer du chant dans la page de recherche.
+Cliques sur le lien "Supprimer" sur la page du chant ou sur celui se trouvant dans l'encadrer du chant dans la page de recherche.
 
 Confirme la suppression. **Celle-ci est définitive**.
