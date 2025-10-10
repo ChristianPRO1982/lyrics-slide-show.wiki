@@ -16,7 +16,7 @@ Enfin tu peux créer, modifier, supprimer des refrains ou des couplets.
 
 > Note : Chaque bloc (refrain ou couplet) sont vérifiés automatiquement et des messages indiquant que des règles ne sont pas suivis : nombre de ligne maximum et nombre de caractère pour au moins une lignes maximum. Ceci indique que pour un affichage optimum du chant, il faut suivre ces règles au risque que le texte dépasse les slides lors d'une animation.
 
-# Modération
+## Modération
 Les modérateurs peuvent faire les actions suivantes :
 * Valider / invalider un chant
 * Gérer la liste des tags : genre / artiste / groupe
