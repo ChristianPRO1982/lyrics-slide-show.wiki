@@ -1,14 +1,33 @@
-# A quoi sert un groupe
-Il est essentiel d'avoir un groupe pour créer et utiliser une animation.
-> C'est essentiel pour ne pas perdre du temps à rechercher ses animations !
+## À quoi sert un groupe ?
 
-# Comment faire ?
-## prérequis
-Premièrement, il faut être connecté pour pouvoir créer un groupe.
+Les animations de Lyrics Slide Show sont rattachées à un groupe.
+
+Il faut donc avoir sélectionné un groupe pour créer et utiliser des animations.
+
+Un groupe permet de regrouper les animations d'une même équipe, communauté, paroisse, groupe scout ou autre organisation.
+
+## Prérequis
+
+Il faut être **connecté** pour créer un groupe.
+
+> Une fois créé, le groupe pourra cependant être utilisé par d'autres personnes selon son mode d'accès.
 
 ## Créer un groupe
-1. Va dans l'onglet "Liste des groupes". En haut à droite pour les pc ou alors en bas de page, tu trouveras une zone pour ajouter le nom de ton groupe et appui sur "ajouter".
-2. La page se charge pour finir l'enregistrement. Tu peux ajouter une description ou modifier le nom du groupe. Un administrateur est obligatoire pour créer un groupe. Par défaut c'est ton Username qui est choisi. Tu peux mettre celui d'un autre membre du site à condition de connaitre son Username.
-> Dans tous les cas, le nom, la description et les admins du groupe sont modifiables après coup.
 
-> Attention, il n'est pas possible de créer deux groupes avec le même nom, il doit être unique.
+1. Va dans **« Liste des groupes »**.
+2. Dans la zone **« Créer un groupe »**, indique :
+
+   * le nom du groupe ;
+   * éventuellement quelques informations ou une description.
+3. Clique sur **« Créer le groupe »**.
+
+Le groupe est alors automatiquement :
+
+* créé en mode **ouvert 🌐** ;
+* sélectionné comme groupe courant ;
+* associé à ton compte ;
+* et tu en deviens le premier **responsable**.
+
+Tu arrives ensuite sur la page de modification du groupe, où tu peux notamment modifier ses informations, le fermer, gérer ses responsables et ses membres ou créer un secret d'accès.
+
+> Le nom d'un groupe doit être unique. Il n'est donc pas possible de créer deux groupes portant le même nom, même avec une différence de majuscules/minuscules.
