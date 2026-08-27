@@ -1,3 +1,5 @@
+## Faire une remarque ou demander une correction sur un chant
+
 Lorsqu'un chant est déjà validé et que tu ne peux pas le modifier directement, Lyrics Slide Show permet de **signaler une correction** aux modérateurs.
 
 Cette fonction peut servir par exemple à signaler :
@@ -7,6 +9,12 @@ Cette fonction peut servir par exemple à signaler :
 * une erreur dans le titre ou le sous-titre ;
 * une information manquante ;
 * toute autre modification qui semble nécessaire.
+
+## Prérequis
+
+Il faut être **connecté** pour signaler une correction.
+
+Un utilisateur non connecté peut uniquement consulter les chants non licenciés. Il ne peut effectuer aucune modification ni envoyer de demande de correction.
 
 ## Statuts des chants
 
@@ -24,13 +32,13 @@ Un chant non validé peut être modifié directement par n'importe quel **utilis
 
 Il n'est donc normalement pas nécessaire d'envoyer une demande de correction : si tu es connecté, tu peux directement modifier le chant.
 
-> Un utilisateur non connecté ne peut pas modifier un chant.
+> Un utilisateur non connecté reste en lecture seule et ne peut pas modifier le chant.
 
 ## Chant validé ✔️
 
 Lorsqu'un chant est validé, sa modification directe est réservée aux modérateurs et administrateurs.
 
-Si tu remarques une erreur, tu peux cependant utiliser le bouton :
+Un utilisateur connecté qui remarque une erreur peut cependant utiliser le bouton :
 
 **« Signaler une correction »**
 
@@ -58,8 +66,8 @@ Lorsque toutes les demandes ont été traitées, le chant revient au statut norm
 
 ## Qui peut envoyer une demande ?
 
-L'action **« Signaler une correction »** est proposée lorsqu'un chant est validé et que tu n'as pas le droit de le modifier directement.
+Un **utilisateur connecté** peut utiliser l'action **« Signaler une correction »** lorsqu'un chant est validé et qu'il n'a pas le droit de le modifier directement.
 
-Elle peut donc également être disponible pour un utilisateur non connecté, à condition que le chant soit accessible publiquement.
+Les modérateurs et administrateurs pouvant modifier directement les chants validés, ils n'ont normalement pas besoin de passer par cette fonction.
 
-Un chant sous licence 📄 reste cependant inaccessible à un invité.
+Un utilisateur non connecté ne peut jamais envoyer de demande de correction.
