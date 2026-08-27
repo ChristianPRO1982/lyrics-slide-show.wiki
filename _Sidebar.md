@@ -15,7 +15,7 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 7. [Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
 
 ### Animations
-1. [Animations : recherche/création/modification/suppression](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-%E2%80%90-recherche-%E2%80%90-cr%C3%A9ation-%E2%80%90-modification-%E2%80%90-suppression)
+1. [Animations : Liste des animations et historique](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Liste-des-animations-et-historique)
 
 ### La "Smarthpone view"
 * **[SMARTPHONE VIEW](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)**
