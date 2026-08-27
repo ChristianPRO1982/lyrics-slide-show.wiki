@@ -1,0 +1,1 @@
+"smarthpone view"
