@@ -49,8 +49,11 @@ Il permet notamment de modifier :
 * le titre ;
 * le sous-titre ;
 * la description ;
-* le mode d'affichage des slides ;
-* le statut de validation pour les modérateurs et administrateurs.
+* le mode d'affichage des slides.
+
+Les modérateurs et administrateurs disposent également des fonctions liées à la validation du chant.
+
+Voir : [Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
 
 ### Titre et sous-titre
 
@@ -242,87 +245,13 @@ Cette page permet notamment de gérer :
 
 ## Modération
 
-Les modérateurs et administrateurs disposent de droits supplémentaires sur les chants.
+Les modérateurs et administrateurs disposent de fonctions supplémentaires pour :
 
-Ils peuvent notamment :
+* valider ou dévalider un chant ;
+* modifier un chant déjà validé ;
+* consulter et traiter les demandes de modification ;
+* gérer certains référentiels partagés.
 
-* valider un chant ;
-* dévalider un chant lorsque son état le permet ;
-* modifier ou supprimer un chant déjà validé ;
-* consulter les demandes de modification ;
-* indiquer si une demande a été traitée ou doit encore être traitée ;
-* gérer les référentiels de genres, artistes et groupes de musique.
+Ces fonctions sont détaillées dans la page dédiée :
 
-### Valider un chant
-
-La validation signifie que le chant est considéré comme suffisamment fiable pour être protégé contre les modifications ordinaires.
-
-Une fois validé, seuls les modérateurs et administrateurs peuvent encore le modifier directement.
-
-Le chant porte alors le marqueur :
-
-**✔️**
-
-### Voir toutes les demandes de modification
-
-Lorsqu'un chant possède des demandes de modification, les modérateurs et administrateurs peuvent disposer du lien :
-
-**« Voir toutes les demandes de modification »**
-
-Ce lien ouvre une fenêtre regroupant les demandes associées au chant.
-
-Les demandes sont organisées avec :
-
-1. les demandes **non lues** en premier ;
-2. puis les demandes déjà **lues**.
-
-Cela permet au modérateur de distinguer rapidement les corrections restant à examiner de celles qui ont déjà été traitées.
-
-### Marquer une demande comme lue ou non lue
-
-Pour chaque demande, le modérateur peut utiliser :
-
-* **« Marquer lu »** lorsque la demande a été examinée ;
-* **« Marquer non lu »** si elle doit de nouveau être considérée comme restant à traiter.
-
-Ces actions ne modifient pas directement le texte de la demande. Elles modifient son état de traitement.
-
-Cet état a une influence directe sur le statut du chant.
-
-### Statut ✔️⁉️ et demandes de modification
-
-Lorsqu'un chant validé possède au moins une demande de modification non lue, il porte le statut :
-
-**✔️⁉️ Chant validé avec des demandes de correction**
-
-Le chant reste validé, mais cela indique qu'une correction doit encore être examinée.
-
-Lorsque toutes les demandes sont marquées comme lues, le chant revient automatiquement au statut :
-
-**✔️ Chant validé**
-
-Si une demande est ensuite de nouveau marquée comme non lue, le chant repasse en :
-
-**✔️⁉️**
-
-On peut donc résumer le fonctionnement ainsi :
-
-`✔️ → nouvelle demande → ✔️⁉️`
-
-`✔️⁉️ → toutes les demandes traitées → ✔️`
-
-`✔️ → une ancienne demande repasse non lue → ✔️⁉️`
-
-### Dévalider un chant
-
-Un modérateur peut dévalider un chant en statut ✔️ afin qu'il redevienne modifiable par les utilisateurs connectés.
-
-Un chant en statut ✔️⁉️ ne peut pas être directement dévalidé.
-
-Il faut d'abord traiter les demandes de modification encore non lues afin que le chant revienne au statut :
-
-**✔️**
-
-Le chant peut ensuite être dévalidé séparément.
-
-> Le traitement des demandes et la dévalidation sont donc deux actions distinctes.
+[Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
