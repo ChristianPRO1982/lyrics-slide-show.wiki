@@ -95,16 +95,12 @@ Les nouvelles métadonnées sont alors associées au chant.
 Il faut distinguer :
 
 * **associer une référence existante à un chant** ;
-* **modifier la liste générale des références disponibles sur Lyrics Slide Show**.
+* **gérer la liste générale des références disponibles dans Lyrics Slide Show**.
 
-Un utilisateur ayant le droit de modifier un chant peut sélectionner les genres, artistes et groupes de musique existants.
+Un utilisateur ayant le droit de modifier un chant peut lui associer ou lui retirer des genres, artistes et groupes de musique existants.
 
-En revanche, seuls les **modérateurs et administrateurs** peuvent gérer les listes générales.
+La création, la modification et la suppression des références générales sont en revanche réservées aux **modérateurs et administrateurs**.
 
-Ils peuvent notamment créer, modifier ou supprimer :
+Une modification de ces référentiels peut avoir un impact sur plusieurs chants qui les utilisent.
 
-* les genres ;
-* les artistes ;
-* les groupes de musique.
-
-> Modifier une référence générale peut avoir un impact sur plusieurs chants qui utilisent cette même référence.
+Voir : [Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
