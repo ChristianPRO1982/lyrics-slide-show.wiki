@@ -18,8 +18,11 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 1. [Animations : recherche/création/modification/suppression](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-%E2%80%90-recherche-%E2%80%90-cr%C3%A9ation-%E2%80%90-modification-%E2%80%90-suppression)
 
 ### La "Smarthpone view"
-**[SMARTPHONE VIEW](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)**
+* **[SMARTPHONE VIEW](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)**
 
 ### Connexion
 * [Pourquoi se connecter](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Connexion)
 * [Connexion - déconnexion](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Connexion---d%C3%A9connexion)
+
+### Modération du site
+* [Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
