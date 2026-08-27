@@ -1,15 +1,63 @@
-# Habilitation
-Tu dois être connecté pour pouvoir créer, modifier et supprimer un chant.
-> Seul les modérateurs peuvent modifier et supprimer un *chant validé*
+## Qui peut créer un chant ?
 
-# Comment faire ?
-Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
+Il faut être **connecté** à Lyrics Slide Show pour créer un chant.
 
-Dans la partie de droite pour les PC ou en pied de page pour les tablettes et smartphones, tu trouveras un formulaire pour créer un nouveau chant.
-> Utilises la loupe "🔎" pour aller directement dans la partie recherche qui se trouve être à coté du formulaire de création de chant.
+Un utilisateur non connecté peut uniquement consulter les chants non licenciés. Il ne peut ni créer, ni modifier, ni supprimer de chant.
 
-Le formulaire te demanderas seulement le titre et le sous-titre. Ce dernier peut être utile pour éviter les doublons.
-> Les doublons (titre + sous-titre) sont interdits. En cas de doublon, un message d'erreur s'affichera et les noms indiqués dans les champs *titre* et *sous-titre* seront toujours affichés.
+> Une fois un chant validé, seuls les modérateurs et administrateurs peuvent encore le modifier ou le supprimer.
 
-> En cas de réussite de création d'un nouveau chant, il n'y a pas de message de validation mais la recherche est adaptée pour afficher les chants avec des titres très proches.
-Tu pourras alors cliquer dessus pour le modifier.
+## Comment créer un chant ?
+
+Va dans le menu **Liste des chants** :
+
+https://lss.carthographie.fr/songs/
+
+Le bouton flottant **➕** permet d'aller directement à la zone **« Nouveau chant »** ou directement en allant à la fin de cette page.
+
+## Informations demandées
+
+La création commence volontairement avec seulement deux informations :
+
+* **Titre** : obligatoire ;
+* **Sous-titre** : facultatif.
+
+Le sous-titre permet notamment de différencier plusieurs chants portant le même titre.
+
+Les autres informations, les paroles et les métadonnées seront ajoutées ensuite depuis la page de modification du chant.
+
+## Éviter les doublons
+
+Deux chants ne peuvent pas avoir exactement le même couple :
+
+**Titre + Sous-titre**
+
+Par exemple, il est possible d'avoir :
+
+* `Alléluia - Messe de Saint Paul`
+* `Alléluia - Messe de Saint Jean`
+
+mais il n'est pas possible de créer deux fois :
+
+`Alléluia - Messe de Saint Paul`
+
+Le bouton de création est normalement désactivé lorsque le titre est vide ou lorsqu'un chant possédant déjà le même titre et le même sous-titre est détecté.
+
+> Si un doublon est malgré tout détecté au moment de l'enregistrement, Lyrics Slide Show ouvre le chant existant au lieu d'en créer un nouveau.
+
+## Après la création
+
+Clique sur **« Créer le nouveau chant »**.
+
+Le chant est alors créé avec le statut **non validé**.
+
+Tu es directement envoyé sur sa page de modification afin de pouvoir ajouter :
+
+* les paroles ;
+* les couplets et refrains ;
+* la description ;
+* le mode d'affichage ;
+* les différentes options propres au chant.
+
+Les genres, groupes de musique, artistes et liens associés peuvent ensuite être gérés dans les **métadonnées** du chant.
+
+> Un nouveau chant reste modifiable par les utilisateurs connectés tant qu'il n'a pas été validé par un modérateur.
