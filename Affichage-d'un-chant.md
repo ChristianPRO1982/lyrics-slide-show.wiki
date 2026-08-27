@@ -1,38 +1,182 @@
-# Habilitation
-Tout le monde peut afficher un chant peu importe leur statut. Seul les chants sous licence "📄" ne peuvent pas être affichés.
+## Affichage d'un chant
 
-## Statuts des chants
-1. non validé (pas d'émoji) > peut être modifié par tout le monde
-2. validé : ✔️ > peut être modifié par uniquement par les modérateurs
-3. validé avec remarques : ✔️⁉️ > peut être modifié par uniquement par les modérateurs
-* Chant sous licence : 📄 > ce n'est pas réellement un statut. Ce sont les chants avec droits d'auteur n'étant pas en accès libre.
+## Qui peut afficher un chant ?
 
-# Comment faire ?
-Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
+Les chants peuvent être consultés sans être connecté, quel que soit leur statut de validation.
 
-Recherches ton chant. Tu trouveras déjà plusieurs informations avant même d'ouvrir la page du chant : Titre + sous-titre + statut et licence / les tags qui caractérises les chants en genre, nom du groupe du musique, nom de l'autrice ou l'auteur / actions rapides
+Une exception concerne les chants sous licence 📄 :
 
-## Actions rapides
-* Titre du chant : ce premier lien permet d'aller sur la page du chant.
-* Description ⓘ : ce lien n'ouvre pas de page mais une zone de texte affichant la description du chant.
-* Modifier : voir 
-[Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
-* Supprimer : voir [Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
-* Contacter les modérateurs : voir [Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)
-* 📱 : ce lien affiche le texte du chant pour une lecture sur smartphone la plus agréable possible.
-* 🖨️💯 : ce lien, d'impression ou de copier/coller, affiche le texte du chant avec le refrain entre les couplets tel qu'il sera chanté.
-* 🖨️1️⃣ : ce lien, d'impression ou de copier/coller, affiche le texte du chant avec un refrain seul refrain afin de permettre de le coller sur une feuille de chant.
+* un **invité** ne peut pas consulter un chant sous licence ;
+* un **utilisateur connecté** peut consulter l'ensemble du catalogue.
 
-## Page d'affichage d'un chant
-Il existe trois blocs dans cette page.
+### Statuts et marqueurs des chants
 
-### Bloc principal
-Au centre sur les pc et en haut de page sur les tablettes et smartphones. Il affiche le texte complet du chant avec tous les refrains répétés, les ponts, etc.
+Plusieurs marqueurs peuvent apparaître à côté du titre :
 
-### Bloc action
-A gauche sur les pc ou afficher après le bloc principal sur les smartphones. Il affiche toutes les actions permises : modification / affichage pour smartphone / etc.
+* aucun marqueur : chant **non validé** ;
+* ✔️ : chant **validé** ;
+* ✔️⁉️ : chant validé avec une ou plusieurs demandes de correction à traiter ;
+* 📄 : chant **sous licence** ;
+* 2️⃣ : chant utilisant un mode d'affichage sur deux parties de slide ;
+* ⭐ : chant enregistré dans tes favoris.
 
-On y retrouve aussi les liens externes documentant ce chant comme les sites permettant d'acheter les partitions.
+Les marqueurs 📄/2️⃣/⭐ ne sont pas des statuts de validation.
 
-### Bloc description
-A droite sur les pc ou afficher après le bloc action sur les smartphones. Il affiche les tags et la description du chant.
+Un chant non validé peut être modifié par un utilisateur connecté.
+
+Une fois validé, sa modification est réservée aux modérateurs et administrateurs.
+
+## Ouvrir un chant
+
+Va dans le menu **Liste des chants** :
+
+https://lss.carthographie.fr/songs/
+
+Utilise ensuite la recherche pour retrouver ton chant.
+
+Depuis la liste, plusieurs informations sont déjà disponibles :
+
+* titre et sous-titre ;
+* statut de validation et licence ;
+* description lorsqu'elle existe ;
+* genres 🎼 ;
+* groupes de musique 👥 ;
+* artistes 👤 ;
+* éventuel mode double slide 2️⃣ ;
+* éventuel favori ⭐.
+
+Cliquer sur le **titre du chant** ouvre sa page complète.
+
+## Actions disponibles depuis la liste
+
+Selon le chant et tes droits, plusieurs actions peuvent apparaître.
+
+### Afficher
+
+Ouvre la page complète du chant.
+
+### Modifier
+
+Permet de modifier le chant lorsque tu en as le droit.
+
+Voir : [[Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
+
+### Supprimer
+
+Permet de supprimer un chant lorsque tu en as le droit.
+
+Voir : [[Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
+
+### 📱 Vue smartphone
+
+Ouvre une version très légère du chant destinée principalement à la lecture.
+
+Elle affiche le texte complet du chant dans un format simple, pratique sur smartphone ou sur un écran ne nécessitant pas l'interface complète de Lyrics Slide Show.
+
+### 🖨️ Impression
+
+Donne accès aux variantes de texte prévues pour l'impression ou la récupération du chant.
+
+Il est notamment possible d'utiliser :
+
+* une version avec **un seul refrain** ;
+* une version avec **toutes les répétitions du refrain**.
+
+## Page complète d'un chant
+
+La page d'un chant regroupe toutes les informations utiles concernant celui-ci.
+
+### Titre
+
+Le titre complet du chant est affiché avec ses différents marqueurs éventuels :
+
+* ✔️ ou ✔️⁉️ pour la validation ;
+* 📄 pour la licence ;
+* 2️⃣ pour un mode d'affichage double slide ;
+* ⭐ si le chant fait partie de tes favoris.
+
+### Description
+
+Lorsqu'une description existe, elle est affichée sous forme de résumé.
+
+Si elle est trop longue, le lien `[...]` permet d'afficher la description complète.
+
+### Tags et métadonnées
+
+Une zone **# Tags** regroupe les références associées au chant, notamment :
+
+* 🎼 genres ;
+* 👥 groupes de musique ;
+* 👤 artistes.
+
+Ces informations permettent de caractériser le chant et sont également utilisables dans la recherche avancée.
+
+### Liens associés
+
+Un chant peut posséder plusieurs liens complémentaires.
+
+Ils peuvent notamment renvoyer vers :
+
+* une partition ;
+* un fichier ou une ressource audio ;
+* une vidéo YouTube ;
+* une page Web ;
+* une autre ressource liée au chant.
+
+Ils permettent par exemple d'indiquer où écouter le chant ou acheter légalement sa partition.
+
+### Paroles
+
+Le texte du chant est affiché avec sa structure complète :
+
+* couplets ;
+* refrains ;
+* ponts ;
+* pré-refrains ou autres blocs lorsqu'ils existent.
+
+L'ordre affiché tient compte de la structure enregistrée pour le chant et des répétitions de refrain.
+
+## Actions disponibles sur la page du chant
+
+Les actions proposées dépendent de ton statut et des droits associés au chant.
+
+### Favoris ⭐
+
+Un utilisateur connecté peut ajouter ou retirer le chant de ses favoris.
+
+Les favoris peuvent ensuite être utilisés comme filtre depuis la recherche des chants.
+
+### Modifier
+
+Si le chant est non validé, un utilisateur connecté peut le modifier.
+
+Pour un chant validé, cette possibilité est réservée aux modérateurs et administrateurs.
+
+### Métadonnées
+
+Lorsque tu as les droits de modification, une page spécifique permet de gérer les informations associées au chant : genres, groupes, artistes, liens et autres métadonnées.
+
+### Supprimer
+
+La suppression est disponible uniquement lorsque tu disposes également du droit de modifier le chant.
+
+### Signaler une correction
+
+Lorsqu'un chant est validé et que tu ne peux pas le modifier directement, l'action **« Signaler une correction »** permet d'envoyer une remarque aux modérateurs.
+
+Elle peut être utilisée aussi bien pour signaler une faute que pour proposer une modification du texte ou des informations du chant.
+
+Voir : [[Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)
+
+## Copier le texte sans mise en forme
+
+La page propose également deux variantes permettant de récupérer facilement le texte brut du chant :
+
+* **un seul refrain** ;
+* **toutes les répétitions de refrain**.
+
+Le texte s'ouvre dans une fenêtre permettant de le copier directement.
+
+La version **un seul refrain** est pratique pour préparer une feuille de chants compacte.
+
+La version **toutes les répétitions de refrain** restitue davantage le déroulement réel du chant.
