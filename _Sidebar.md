@@ -18,6 +18,7 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 1. [Animations : Liste des animations et historique](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Liste-des-animations-et-historique)
 2. [Animations : Créer une animation](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Cr%C3%A9er-une-animation)
 3. [Animations : Modifier une animation](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/modifier-une-animation)
+4. [Animations : Personnaliser l'affichage des slides](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-:-Personnaliser-l'affichage-des-slides)
 
 ### La "Smarthpone view"
 * **[SMARTPHONE VIEW](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)**
