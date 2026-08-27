@@ -1,54 +1,209 @@
-# Habilitation
-Tout le monde peut recherche un chant peu importe leur statut. Seul les chants sous licence "📄" ne peuvent pas être affichés.
+La recherche de chants est une fonction centrale de Lyrics Slide Show. Elle permet aussi bien de retrouver rapidement un titre que d'effectuer des recherches très précises à partir des paroles, des genres, des artistes ou d'autres critères.
 
-## Statuts des chants
-1. non validé (pas d'émoji) > peut être modifié par tout le monde
-2. validé : ✔️ > peut être modifié par uniquement par les modérateurs
-3. validé avec remarques : ✔️⁉️ > peut être modifié par uniquement par les modérateurs
-* Chant sous licence : 📄 > ce n'est pas réellement un statut. Ce sont les chants avec droits d'auteur n'étant pas en accès libre.
+## Qui peut rechercher un chant ?
 
-# Comment faire ?
-Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
+Tout le monde peut utiliser la recherche, même sans être connecté.
 
-Dans la partie de droite pour les PC ou en pied de page pour les tablettes et smartphones, tu trouveras un formulaire pour rechercher un chant.
-> Utilises la loupe "🔎" pour aller directement dans la partie recherche qui se trouve être à coté du formulaire de création de chant.
+Il existe cependant une différence concernant les chants sous licence :
 
-# Invité ou membre du site ?
-## Invité (non connecté au site)
-> 🔓 Si tu n'es pas connecté au site, seul la recherche simple est disponible. Elle permet de recherche uniquement dans le titre et le sous-titre des chants. Il existe aussi une restriction sur certain chant qui ne peuvent pas être affichés si tu n'es pas connecté.
+* un **invité** peut rechercher et consulter les chants qui ne sont pas sous licence ;
+* un **utilisateur connecté** a accès à l'ensemble du catalogue, y compris aux chants sous licence marqués 📄.
 
-## Membre du site (connecté)
-> 🔒 Les membres du site ont accès à tous les chants. Ils peuvent, de plus, faire des recherches avancées et les sauvegarder.
+### Statuts et marqueurs des chants
 
-## Recherche simple
-Elle permet de rechercher dans le titre et le sous-titre des chants. Les mots tapés sont recherchés dans le même ordre dans le titre + le sous-titre. Attention, la recherche est **sensible aux accents**.
+Plusieurs marqueurs peuvent apparaître à côté d'un chant :
+
+* aucun marqueur : chant **non validé** ;
+* ✔️ : chant **validé** ;
+* ✔️⁉️ : chant validé avec une ou plusieurs demandes de correction à traiter ;
+* 📄 : chant **sous licence** ;
+* 2️⃣ : le chant utilise un mode d'affichage sur deux parties de slide.
+* ⭐ : chant dans la liste des favoris de l'utilisateur
+
+Les marqueurs 📄/2️⃣/⭐ ne sont pas des statuts de validation.
+
+Un chant non validé peut être modifié par un utilisateur connecté. Une fois validé, sa modification est réservée aux modérateurs et administrateurs.
+
+## Accéder à la recherche
+
+Va dans **🎼 Liste des chants** :
+
+https://lss.carthographie.fr/songs/
+
+Le bouton flottant **🔎** permet d'aller directement à la zone de recherche.
+
+## Recherche par texte
+
+Le champ principal permet de rechercher un texte dans le **titre** ou le **sous-titre** des chants.
+
+La recherche est :
+
+* insensible aux majuscules et minuscules ;
+* insensible aux accents ;
+* tolérante aux espaces supplémentaires.
+
+Ainsi, rechercher :
+
+`eglise`
+
+permet également de trouver :
+
+`Église`
+
+### Recherche de plusieurs mots
+
+Lorsque plusieurs mots sont saisis, leur ordre est conservé, mais ils ne sont pas obligés d'être directement les uns à côté des autres.
+
+Par exemple :
+
+`amour dieu`
+
+peut retrouver un titre contenant :
+
+`L'amour immense de Dieu`
+
+Les différents éléments doivent cependant apparaître dans le même champ recherché : titre, sous-titre, description ou bloc de paroles selon les options utilisées.
+
+## Invité ou utilisateur connecté ?
+
+### Invité
+
+Sans connexion, la recherche reste volontairement simple.
+
+Elle permet de rechercher dans :
+
+* le titre ;
+* le sous-titre.
+
+Les chants sous licence 📄 sont exclus des résultats.
+
+## Utilisateur connecté
+
+Un utilisateur connecté dispose de la recherche complète.
+
+En plus de la recherche par titre et sous-titre, il peut utiliser :
+
+* la description et les paroles ;
+* les genres 🎼 ;
+* les groupes de musique 👥 ;
+* les artistes 👤 ;
+* le statut de validation ;
+* les favoris ⭐ ;
+* la logique **OU / ET** entre les références sélectionnées.
+
+Les critères de recherche sont automatiquement conservés dans les préférences de l'utilisateur.
+
+Lors d'un prochain retour sur la liste des chants, la dernière recherche est donc restaurée.
+
+Le bouton **Réinitialiser** permet de repartir d'une recherche vide.
+
+## Inclure la description et les paroles
+
+L'option **« Inclure description et paroles »** étend la recherche textuelle.
+
+Le texte recherché peut alors être trouvé dans :
+
+* le titre ;
+* le sous-titre ;
+* la description ;
+* les couplets ;
+* les refrains ;
+* les autres blocs constituant les paroles du chant.
+
+> Pour plusieurs mots, leur ordre doit être respecté à l'intérieur d'un même élément. La recherche ne commence donc pas dans un couplet pour se terminer dans un autre.
 
 ## Recherche avancée
-En tant que membre du site, et en plus d'utiliser la recherche simple, tu peux utiliser la recherche avancée. Celle-ci est automatiquement sauvegardée à chaque fois que tu utilises le bouton "sauvegarder et rechercher". Lorsque que tu cliques sur ce bouton, la recherche avancée est lancée.
 
-Sans autre option, la recherche est la même que la recherche simple mais elle n'est pas **sensible aux accents**. Mais tu as accès à plusieurs options : 
+Le lien **« Recherche avancée »** affiche les critères supplémentaires.
 
-### 1. "Recherche dans les descriptions et le texte des chants"
-En cochant cette case, tu augmentes le champ de recherche aux descriptions des chants ainsi qu'aux couplets et refrains des chants.
-> Note : les mots sont toujours rechercher dans l'ordre indiquer dans le champ de recherche. Ceci s'applique pour le titre + sous-titre (les deux sont concaténés), la description d'un chant, un couplet ou le refrain individuellement.
+### Validation
 
-## 2. lien "Recherche avancée"
-En cliquant sur ce lien, d'autres options apparaissent.
+Trois possibilités sont proposées :
 
-### 2.1. "Chant validé" / "Chant non validé"
-Ces deux cases à cocher imposent que tous les chants affichés ont soit été validés par un modérateur soit ils n'ont pas encore été validés par un modérateur.
-> Tu ne peux pas sélectionner les deux options en même temps, ça n'a pas de sens.
+* **Tous les chants** ;
+* **Chants validés** ;
+* **Chants non validés**.
 
-### 2.2. "Logique par : OU  ET"
-Cette option a une influence sur les tags ci-dessous. Elle indique comment les groupes de tags seront traités. Il existe trois groupes de tags : 
-1. 🎼 : les genres
-2. 👥 : les groupes de musique
-3. 👤 : les artistes
+Les chants ✔️ et ✔️⁉️ sont tous les deux considérés comme des chants validés.
 
-Une logique par "OU" (par défaut) fera que la recherche cherchera n'importe quel tag du groupe. Une logique par "ET", alors la recherche affichera des chants qui sont tagués avec tous les tags du groupe choisis.
-> **Attention :** les groupes de tags sont indépendants les uns des autres. La logique de "OU" et de "ET" n'est valable qu'à l'intérieur d'un groupe de tag.
+### Favoris uniquement
 
-> **Exemple :** Une recherche avec une logique de "OU" avec les genres "variété française", "promesse", "SGDF", le groupe "Jamboree", l'artiste "Grégoire" et l'artiste "Jean-Jacques Goldman" affichera donc tous les chants ainsi : 
-> 1. les chants sont tagués en genre soit "variété française", soit "promesse", soit "SGDF", soit deux à la fois, soir les trois à la fois
-> 2. **ET** les chants sont tous tagués "groupe de musique" : "Jamboree"
-> 3. **ET** les chants sont tagués "artiste" soit "Grégoire", soit "Jean-Jacques Goldman", soit les deux à la fois
+Un utilisateur connecté peut marquer des chants comme favoris ⭐.
+
+L'option **« Favoris uniquement »** limite alors les résultats aux chants présents dans ses favoris.
+
+Un raccourci **💫 Afficher mes favoris** permet également d'afficher temporairement uniquement les favoris.
+
+> Ce raccourci ne remplace pas la recherche enregistrée. Il suffit de revenir à la recherche enregistrée pour retrouver les critères précédents.
+
+## Genres, groupes et artistes
+
+La recherche peut être affinée avec trois familles de références :
+
+* 🎼 **Genre** : style musical, usage, répertoire...
+* 👥 **Groupe** : groupe de musique ou formation ;
+* 👤 **Artiste** : auteur, compositeur ou interprète référencé.
+
+Plusieurs références peuvent être sélectionnées simultanément.
+
+Les familles sont indépendantes : sélectionner au moins un genre **et** un artiste impose que le chant corresponde aux critères de genre **ET** aux critères d'artiste.
+
+### Logique OU
+
+C'est le fonctionnement par défaut.
+
+À l'intérieur d'une même famille, le chant doit correspondre à **au moins une** des références sélectionnées.
+
+#### Exemple
+
+Genres sélectionnés :
+
+* 🎼 SGDF
+* 🎼 Promesse
+* 🎼 Louange
+
+Artistes sélectionnés :
+
+* 👤 Grégoire
+* 👤 Jean-Jacques Goldman
+
+Avec la logique **OU**, le résultat doit être :
+
+**(SGDF OU Promesse OU Louange)**
+**ET**
+**(Grégoire OU Jean-Jacques Goldman)**
+
+Un chant n'a donc pas besoin de posséder tous les genres ou tous les artistes sélectionnés.
+
+### Logique ET
+
+Avec la logique **ET**, un chant doit posséder **toutes les références sélectionnées à l'intérieur de chaque famille**.
+
+Avec le même exemple, le résultat devrait être :
+
+**SGDF ET Promesse ET Louange**
+**ET**
+**Grégoire ET Jean-Jacques Goldman**
+
+Cette option est particulièrement utile lorsqu'on cherche un chant correspondant à plusieurs caractéristiques très précises.
+
+> La logique OU / ET agit à l'intérieur des familles Genre, Groupe et Artiste. Les différentes familles restent toujours cumulatives entre elles.
+
+## Recherche enregistrée
+
+Pour un utilisateur connecté, les critères utilisés sont automatiquement enregistrés.
+
+Cela comprend notamment :
+
+* le texte recherché ;
+* la recherche dans les descriptions et paroles ;
+* la logique OU / ET ;
+* les genres ;
+* les groupes ;
+* les artistes ;
+* le statut de validation ;
+* le filtre sur les favoris.
+
+Il n'est donc pas nécessaire de sauvegarder manuellement sa recherche.
+
+Le bouton **Réinitialiser** efface les critères enregistrés et permet de revenir à la totalité du catalogue accessible.
