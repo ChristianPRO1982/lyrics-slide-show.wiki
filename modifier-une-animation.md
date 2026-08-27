@@ -1,3 +1,5 @@
+## Modifier une animation
+
 La page **Modifier une animation** permet de préparer le contenu d'une animation avant sa projection.
 
 Elle permet principalement de :
@@ -9,7 +11,9 @@ Elle permet principalement de :
 * choisir le mode d'affichage d'un chant ;
 * choisir les couplets qui seront utilisés pendant cette animation.
 
-Les réglages concernant l'apparence des slides sont présentés dans une page dédiée.
+La personnalisation graphique des slides est détaillée séparément :
+
+[Animations : Personnaliser l'affichage des slides](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-:-Personnaliser-l'affichage-des-slides)
 
 ## Accéder à une animation
 
@@ -62,7 +66,7 @@ Des boutons **➕** permettent d'insérer un chant à l'endroit souhaité dans l
 
 Lors de l'ajout, tu peux parcourir les chants disponibles.
 
-Pour un utilisateur connecté, des fonctions supplémentaires comme la recherche avancée et les favoris peuvent également être proposées.
+Pour un utilisateur connecté, des fonctions supplémentaires comme la **recherche avancée** et les **favoris** peuvent également être proposées.
 
 ### Utiliser plusieurs fois le même chant
 
@@ -74,7 +78,7 @@ Cela permet par exemple d'avoir :
 
 `Chant A → Chant B → Chant A`
 
-Les deux occurrences de `Chant A` peuvent ensuite avoir leurs propres réglages dans l'animation.
+Les deux occurrences de `Chant A` restent indépendantes dans la préparation de l'animation.
 
 ### Réorganiser les chants
 
@@ -92,9 +96,9 @@ L'action **« Supprimer »** retire le chant de cette animation.
 
 Le mode **Modification** affiche une carte pour chaque chant présent dans la playlist.
 
-Ces réglages concernent uniquement cette occurrence du chant dans l'animation.
+Les réglages effectués ici concernent uniquement cette occurrence du chant dans l'animation.
 
-Ils ne modifient donc jamais le chant source présent dans la bibliothèque.
+Ils ne modifient jamais le chant source présent dans la bibliothèque.
 
 ## Choisir l'affichage des slides
 
@@ -109,13 +113,11 @@ Il peut ensuite être adapté pour cette animation.
 Les différents modes permettent notamment :
 
 * un affichage classique sur toute la slide ;
-* un refrain et un couplet affichés en parallèle ;
-* un refrain seul puis en parallèle avec les couplets ;
+* un refrain seul puis affiché en parallèle avec les couplets ;
+* un refrain et un couplet toujours affichés en parallèle ;
 * des couplets affichés deux par deux.
 
 > Modifier ce choix dans l'animation ne modifie pas le mode d'affichage enregistré sur le chant original.
-
-Le fonctionnement détaillé des modes à deux blocs est présenté dans la page dédiée à l'affichage double des slides.
 
 ## Choisir les couplets à afficher
 
@@ -129,7 +131,7 @@ Cela permet par exemple d'utiliser seulement :
 * une sélection différente selon l'animation ;
 * une version raccourcie d'un chant sans modifier les paroles originales.
 
-> Les refrains ne sont pas masqués par ce système. La sélection concerne les blocs de couplets proposés dans l'éditeur.
+> Les refrains restent toujours disponibles. La sélection concerne les couplets proposés dans l'éditeur.
 
 ## Voir le texte d'un chant
 
@@ -145,17 +147,19 @@ Pour un utilisateur connecté, l'action :
 
 permet également d'ouvrir directement le chant dans la bibliothèque.
 
-## Modifier l'apparence des slides
+## Personnaliser l'affichage des slides
 
-L'animation possède également des réglages permettant de personnaliser l'apparence de la projection :
+L'apparence de la projection peut être personnalisée à plusieurs niveaux :
 
-* au niveau de toute l'animation ;
+* pour toute l'animation ;
 * pour un chant particulier ;
 * pour un couplet particulier.
 
-Ces réglages peuvent concerner notamment les couleurs, la police, la taille du texte, les images de fond et la reprise d'un style existant.
+Ces réglages concernent notamment les couleurs, la police, la taille du texte, les images de fond et la réutilisation d'un style existant.
 
-Cette partie est détaillée dans une page dédiée afin de ne pas alourdir la préparation de la playlist.
+Ils sont détaillés dans la page dédiée :
+
+[Animations : Personnaliser l'affichage des slides](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-:-Personnaliser-l'affichage-des-slides)
 
 ## Lancer Lyrics Slide Show
 
