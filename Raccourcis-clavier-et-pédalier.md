@@ -1,5 +1,3 @@
-## Raccourcis clavier et pédalier
-
 Lyrics Slide Show peut être entièrement piloté au clavier.
 
 Les principales commandes de projection disposent de raccourcis afin de limiter l'utilisation de la souris pendant une animation.
