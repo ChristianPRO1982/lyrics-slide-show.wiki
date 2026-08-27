@@ -1,9 +1,33 @@
-# Habilitation
-Il faut être connecté pour supprimer un chant et les chants validés "✔️" ne peuvent être modifiés et supprimés uniquement par les modérateurs.
+## Supprimer un chant
 
-# Comment faire ?
-Vas sur la page de recherche listant tous les chants, menu : [🎼 Liste des chants](https://www.carthographie.fr/songs/)
+## Qui peut supprimer un chant ?
 
-Cliques sur le lien "Supprimer" sur la page du chant ou sur celui se trouvant dans l'encadrer du chant dans la page de recherche.
+Il faut être **connecté** à Lyrics Slide Show pour supprimer un chant.
 
-Confirme la suppression. **Celle-ci est définitive**.
+Les droits dépendent de son statut :
+
+* un chant **non validé** peut être supprimé par n'importe quel utilisateur connecté ;
+* un chant **validé ✔️** peut être supprimé uniquement par les modérateurs et administrateurs ;
+* un chant **validé avec des demandes de correction ✔️⁉️** reste également réservé aux modérateurs et administrateurs.
+
+Un utilisateur non connecté ne peut supprimer aucun chant.
+
+## Comment supprimer un chant ?
+
+Va dans le menu **Liste des chants** :
+
+https://lss.carthographie.fr/songs/
+
+Recherche le chant souhaité.
+
+Lorsque tu disposes des droits nécessaires, l'action **« Supprimer »** est disponible :
+
+* depuis la liste des chants ;
+* depuis la page du chant ;
+* depuis les pages de modification du chant.
+
+Clique sur **« Supprimer »**, puis confirme la suppression.
+
+> **Attention : la suppression d'un chant est définitive.**
+
+Si tu n'es pas certain qu'un chant doive être supprimé, ne confirme pas l'action.
