@@ -21,8 +21,8 @@ Que veux-tu faire ? ([Voir la matrice des permissions](https://github.com/Christ
 4. [Animations : Personnaliser l'affichage des slides](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Animations-:-Personnaliser-l'affichage-des-slides)
 5. [Animations : Images de fond](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Images-de-fond)
 6. [Animations : Lancer la projection - Lyrics Slide Show](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Lancer-la-projection-%E2%80%90-Lyrics-Slide-Show)
-
-7. [Animations : Supprimer une animation](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-une-animation)
+7. [Animations : Raccourcis clavier et pédalier](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Raccourcis-clavier-et-p%C3%A9dalier)
+8. [Animations : Supprimer une animation](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-une-animation)
 
 ### La "Smarthpone view"
 * **[SMARTPHONE VIEW](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)**
