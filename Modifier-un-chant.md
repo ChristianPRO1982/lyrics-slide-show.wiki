@@ -1,3 +1,5 @@
+## Modifier un chant
+
 ## Qui peut modifier un chant ?
 
 Il faut être **connecté** à Lyrics Slide Show pour modifier un chant.
@@ -25,14 +27,14 @@ Lorsque tu disposes des droits nécessaires, l'action **« Modifier »** est dis
 
 ## Enregistrer les modifications
 
-Les changements effectués dans l'éditeur ne sont pas immédiatement enregistrés en base.
+Les changements effectués dans l'éditeur ne sont pas immédiatement enregistrés.
 
 Deux actions sont proposées :
 
 * **Enregistrer** : sauvegarde les modifications et reste sur la page ;
 * **Enregistrer et quitter** : sauvegarde puis quitte l'éditeur.
 
-> Tant que tu n'as pas enregistré, les modifications effectuées dans la page ne sont pas définitives.
+> Tant que tu n'as pas enregistré, les modifications apportées au chant et à ses blocs ne sont pas définitives.
 
 ## Modifier les informations générales
 
@@ -47,7 +49,8 @@ Il permet notamment de modifier :
 * le titre ;
 * le sous-titre ;
 * la description ;
-* le mode d'affichage des slides.
+* le mode d'affichage des slides ;
+* le statut de validation pour les modérateurs et administrateurs.
 
 ### Titre et sous-titre
 
@@ -75,7 +78,7 @@ Une slide affiche un seul bloc de paroles en pleine largeur.
 
 ### Refrain puis affichage parallèle
 
-Le refrain peut être affiché seul, puis en parallèle avec les couplets.
+Le refrain est affiché seul, puis en parallèle avec le couplet.
 
 Exemple :
 
@@ -111,7 +114,7 @@ puis :
 
 Si un dernier couplet reste seul, il est affiché normalement en pleine largeur.
 
-> Ce choix sert de configuration par défaut lorsqu'un chant est utilisé dans une animation. L'animation pourra ensuite adapter ce comportement si nécessaire.
+> Ce choix sert de configuration par défaut lorsqu'un chant est utilisé dans une animation. L'animation peut ensuite disposer de sa propre configuration pour ce chant.
 
 ## Modifier les paroles
 
@@ -143,7 +146,7 @@ Un seul bloc est édité à la fois.
 
 Le bouton **OK** ferme l'éditeur du bloc.
 
-> Le bouton OK ne sauvegarde pas le chant. Il faut ensuite utiliser **Enregistrer** ou **Enregistrer et quitter** pour enregistrer réellement les modifications.
+> Le bouton **OK** ne sauvegarde pas le chant. Il faut ensuite utiliser **Enregistrer** ou **Enregistrer et quitter**.
 
 ## Ajouter un couplet ou un refrain
 
@@ -174,8 +177,6 @@ Le bouton **« Réorganiser les blocs »** permet de modifier l'ordre du chant.
 
 Les blocs peuvent être déplacés par glisser-déposer.
 
-Cette fonction permet par exemple de déplacer un couplet, un refrain ou un pont sans avoir à supprimer puis recréer les blocs.
-
 Lyrics Slide Show recalcule ensuite automatiquement l'ordre et la numérotation du chant lors de l'enregistrement.
 
 ## Options d'un bloc
@@ -188,13 +189,11 @@ Lyrics Slide Show propose plusieurs options pour cela.
 
 Indique que le bloc fait partie du refrain principal du chant.
 
-Les blocs de refrain sont automatiquement réutilisés par le moteur de rendu aux emplacements prévus dans la structure du chant.
+Les blocs constituant le refrain sont automatiquement réutilisés par le moteur de rendu aux emplacements prévus dans la structure du chant.
 
 ### Suivi
 
-L'option **« Suivi »** indique que ce bloc doit être suivi directement par le bloc suivant.
-
-Le refrain principal n'est alors pas automatiquement réinséré entre les deux.
+L'option **« Suivi »** indique que ce bloc doit être suivi directement par le bloc suivant, sans réinsérer le refrain entre les deux.
 
 Cette option est notamment utile lorsqu'un même couplet est découpé en plusieurs blocs pour rester lisible lors de la projection.
 
@@ -206,11 +205,11 @@ Elle permet notamment de découper un couplet long en plusieurs blocs tout en co
 
 ### Comme un refrain
 
-Cette option permet à un bloc de conserver une logique de couplet dans la structure du chant tout en étant présenté comme un refrain.
+Cette option permet à un bloc de conserver sa place dans la structure des couplets tout en étant présenté comme un refrain.
 
-Elle est utile pour certains blocs particuliers comme des pré-refrains, ponts ou refrains intermédiaires selon la structure du chant.
+Elle peut notamment servir pour certains pré-refrains, ponts ou autres parties particulières d'un chant.
 
-Un bloc **Comme un refrain** peut également avoir son propre préfixe.
+Un bloc **Comme un refrain** peut également posséder son propre préfixe.
 
 ## Préfixes
 
@@ -243,14 +242,15 @@ Cette page permet notamment de gérer :
 
 ## Modération
 
-Les modérateurs et administrateurs disposent de droits supplémentaires.
+Les modérateurs et administrateurs disposent de droits supplémentaires sur les chants.
 
 Ils peuvent notamment :
 
 * valider un chant ;
-* dévalider un chant validé ;
-* modifier un chant déjà validé ;
-* consulter et traiter les demandes de correction ;
+* dévalider un chant lorsque son état le permet ;
+* modifier ou supprimer un chant déjà validé ;
+* consulter les demandes de modification ;
+* indiquer si une demande a été traitée ou doit encore être traitée ;
 * gérer les référentiels de genres, artistes et groupes de musique.
 
 ### Valider un chant
@@ -259,10 +259,70 @@ La validation signifie que le chant est considéré comme suffisamment fiable po
 
 Une fois validé, seuls les modérateurs et administrateurs peuvent encore le modifier directement.
 
+Le chant porte alors le marqueur :
+
+**✔️**
+
+### Voir toutes les demandes de modification
+
+Lorsqu'un chant possède des demandes de modification, les modérateurs et administrateurs peuvent disposer du lien :
+
+**« Voir toutes les demandes de modification »**
+
+Ce lien ouvre une fenêtre regroupant les demandes associées au chant.
+
+Les demandes sont organisées avec :
+
+1. les demandes **non lues** en premier ;
+2. puis les demandes déjà **lues**.
+
+Cela permet au modérateur de distinguer rapidement les corrections restant à examiner de celles qui ont déjà été traitées.
+
+### Marquer une demande comme lue ou non lue
+
+Pour chaque demande, le modérateur peut utiliser :
+
+* **« Marquer lu »** lorsque la demande a été examinée ;
+* **« Marquer non lu »** si elle doit de nouveau être considérée comme restant à traiter.
+
+Ces actions ne modifient pas directement le texte de la demande. Elles modifient son état de traitement.
+
+Cet état a une influence directe sur le statut du chant.
+
+### Statut ✔️⁉️ et demandes de modification
+
+Lorsqu'un chant validé possède au moins une demande de modification non lue, il porte le statut :
+
+**✔️⁉️ Chant validé avec des demandes de correction**
+
+Le chant reste validé, mais cela indique qu'une correction doit encore être examinée.
+
+Lorsque toutes les demandes sont marquées comme lues, le chant revient automatiquement au statut :
+
+**✔️ Chant validé**
+
+Si une demande est ensuite de nouveau marquée comme non lue, le chant repasse en :
+
+**✔️⁉️**
+
+On peut donc résumer le fonctionnement ainsi :
+
+`✔️ → nouvelle demande → ✔️⁉️`
+
+`✔️⁉️ → toutes les demandes traitées → ✔️`
+
+`✔️ → une ancienne demande repasse non lue → ✔️⁉️`
+
 ### Dévalider un chant
 
-Un modérateur peut dévalider un chant validé afin qu'il redevienne modifiable par les utilisateurs connectés.
+Un modérateur peut dévalider un chant en statut ✔️ afin qu'il redevienne modifiable par les utilisateurs connectés.
 
-Un chant en statut ✔️⁉️ ne peut cependant pas être directement dévalidé tant qu'il reste des demandes de correction non traitées.
+Un chant en statut ✔️⁉️ ne peut pas être directement dévalidé.
 
-Il doit d'abord revenir au statut normal ✔️.
+Il faut d'abord traiter les demandes de modification encore non lues afin que le chant revienne au statut :
+
+**✔️**
+
+Le chant peut ensuite être dévalidé séparément.
+
+> Le traitement des demandes et la dévalidation sont donc deux actions distinctes.
