@@ -1,5 +1,3 @@
-## Supprimer un chant
-
 ## Qui peut supprimer un chant ?
 
 Il faut être **connecté** à Lyrics Slide Show pour supprimer un chant.
