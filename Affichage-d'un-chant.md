@@ -1,5 +1,3 @@
-## Affichage d'un chant
-
 ## Qui peut afficher un chant ?
 
 Les chants peuvent être consultés sans être connecté, quel que soit leur statut de validation.
@@ -9,16 +7,17 @@ Une exception concerne les chants sous licence 📄 :
 * un **invité** ne peut pas consulter un chant sous licence ;
 * un **utilisateur connecté** peut consulter l'ensemble du catalogue.
 
-### Statuts et marqueurs des chants
+### Statuts, marqueurs et raccourcis
 
-Plusieurs marqueurs peuvent apparaître à côté du titre :
+Plusieurs marqueurs et raccourcis sont utilisés autour des chants :
 
 * aucun marqueur : chant **non validé** ;
 * ✔️ : chant **validé** ;
 * ✔️⁉️ : chant validé avec une ou plusieurs demandes de correction à traiter ;
 * 📄 : chant **sous licence** ;
 * 2️⃣ : chant utilisant un mode d'affichage sur deux parties de slide ;
-* ⭐ : chant enregistré dans tes favoris.
+* ⭐ : chant enregistré dans tes favoris ;
+* 📱 : permet d'accéder à la **Smartphone view**.
 
 Les marqueurs 📄/2️⃣/⭐ ne sont pas des statuts de validation.
 
@@ -59,19 +58,21 @@ Ouvre la page complète du chant.
 
 Permet de modifier le chant lorsque tu en as le droit.
 
-Voir : [[Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
+Voir : [Modifier un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Modifier-un-chant)
 
 ### Supprimer
 
 Permet de supprimer un chant lorsque tu en as le droit.
 
-Voir : [[Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
+Voir : [Supprimer un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Supprimer-un-chant)
 
-### 📱 Vue smartphone
+### 📱 Smartphone view
 
 Ouvre une version très légère du chant destinée principalement à la lecture.
 
 Elle affiche le texte complet du chant dans un format simple, pratique sur smartphone ou sur un écran ne nécessitant pas l'interface complète de Lyrics Slide Show.
+
+Voir : [Smartphone view](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)
 
 ### 🖨️ Impression
 
@@ -146,6 +147,14 @@ Un utilisateur connecté peut ajouter ou retirer le chant de ses favoris.
 
 Les favoris peuvent ensuite être utilisés comme filtre depuis la recherche des chants.
 
+### 📱 Smartphone view
+
+Le raccourci 📱 permet d'ouvrir directement la **Smartphone view** du chant.
+
+Cette vue est particulièrement adaptée à la lecture des paroles sur un téléphone.
+
+Voir : [Smartphone view](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Smarthpone-view)
+
 ### Modifier
 
 Si le chant est non validé, un utilisateur connecté peut le modifier.
@@ -166,7 +175,7 @@ Lorsqu'un chant est validé et que tu ne peux pas le modifier directement, l'act
 
 Elle peut être utilisée aussi bien pour signaler une faute que pour proposer une modification du texte ou des informations du chant.
 
-Voir : [[Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)
+Voir : [Faire une remarque ou demander une correction sur un chant](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Faire-une-remarque-ou-demander-une-correction-sur-un-chant)
 
 ## Copier le texte sans mise en forme
 
