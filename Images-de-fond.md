@@ -103,3 +103,5 @@ Le lien **« Banque d'images »** présent dans les outils des animations est do
 Pour le fonctionnement détaillé :
 
 [Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/)
+
+coucou
