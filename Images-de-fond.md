@@ -84,3 +84,11 @@ Des contrôles sont notamment effectués sur :
 * ses proportions.
 
 Si l'image ne respecte pas les contraintes du site, un message indique le problème rencontré.
+
+## Après l'envoi
+
+Une image proposée n'est **pas immédiatement ajoutée à la banque utilisable pour les projections**.
+
+Elle est d'abord placée en attente afin de pouvoir être vérifiée.
+
+Une fois modérée et rendue disponible, elle pourra être utilisée dans les animations comme les autres images de fond.
