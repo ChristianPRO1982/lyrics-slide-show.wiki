@@ -71,3 +71,16 @@ La proposition demande notamment :
 * éventuellement un ou plusieurs **genres**.
 
 La cible permet de préciser le contexte ou l'usage auquel l'image est principalement destinée.
+
+## Contraintes sur les images
+
+Lyrics Slide Show vérifie automatiquement que l'image envoyée peut être utilisée comme fond de projection.
+
+Des contrôles sont notamment effectués sur :
+
+* le format du fichier ;
+* sa taille ;
+* ses dimensions ;
+* ses proportions.
+
+Si l'image ne respecte pas les contraintes du site, un message indique le problème rencontré.
