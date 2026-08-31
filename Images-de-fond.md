@@ -71,35 +71,3 @@ La proposition demande notamment :
 * éventuellement un ou plusieurs **genres**.
 
 La cible permet de préciser le contexte ou l'usage auquel l'image est principalement destinée.
-
-## Contraintes sur les images
-
-Lyrics Slide Show vérifie automatiquement que l'image envoyée peut être utilisée comme fond de projection.
-
-Des contrôles sont notamment effectués sur :
-
-* le format du fichier ;
-* sa taille ;
-* ses dimensions ;
-* ses proportions.
-
-Si l'image ne respecte pas les contraintes du site, un message indique le problème rencontré.
-
-## Après l'envoi
-
-Une image proposée n'est **pas immédiatement ajoutée à la banque utilisable pour les projections**.
-
-Elle est d'abord placée en attente afin de pouvoir être vérifiée.
-
-Une fois modérée et rendue disponible, elle pourra être utilisée dans les animations comme les autres images de fond.
-
-## Modération des images
-
-La gestion de la banque d'images est réservée aux **modérateurs et administrateurs**.
-
-Ils peuvent notamment examiner les nouvelles propositions et gérer leur disponibilité.
-
-Le lien **« Banque d'images »** présent dans les outils des animations est donc réservé aux modérateurs.
-Pour le fonctionnement détaillé :
-
-[Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
