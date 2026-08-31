@@ -95,11 +95,7 @@ Une fois modérée et rendue disponible, elle pourra être utilisée dans les an
 
 ## Modération des images
 
-coucou
-
-
-
-coucou
+[text](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
 
 La gestion de la banque d'images est réservée aux **modérateurs et administrateurs**.
 
