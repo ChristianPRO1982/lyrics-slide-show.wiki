@@ -102,3 +102,4 @@ Ils peuvent notamment examiner les nouvelles propositions et gérer leur disponi
 Le lien **« Banque d'images »** présent dans les outils des animations est donc réservé aux modérateurs.
 Pour le fonctionnement détaillé :
 
+[Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/)
