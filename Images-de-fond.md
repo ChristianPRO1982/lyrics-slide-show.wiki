@@ -99,8 +99,6 @@ La gestion de la banque d'images est réservée aux **modérateurs et administra
 
 Ils peuvent notamment examiner les nouvelles propositions et gérer leur disponibilité.
 
-Le lien ** Banque d'images ** présent dans les outils des animations est donc réservé aux modérateurs.
+Le lien **Banque d'images** présent dans les outils des animations est donc réservé aux modérateurs.
 
-Pour le fonctionnement détaillé : [text](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
-
-coucou
+Pour le fonctionnement détaillé : [Modération du site](https://github.com/ChristianPRO1982/lyrics-slide-show/wiki/Mod%C3%A9ration-du-site)
