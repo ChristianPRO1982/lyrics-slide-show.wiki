@@ -1,5 +1,7 @@
 La recherche de chants est une fonction centrale de Lyrics Slide Show. Elle permet aussi bien de retrouver rapidement un titre que d'effectuer des recherches très précises à partir des paroles, des genres, des artistes ou d'autres critères.
 
+[lss.carthographie.fr - recherche](https://lss.carthographie.fr/songs/)
+
 ## Qui peut rechercher un chant ?
 
 Tout le monde peut utiliser la recherche, même sans être connecté.
