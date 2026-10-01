@@ -6,6 +6,8 @@ Il n'est pas nécessaire d'avoir un compte ou d'être connecté : cela dépend d
 
 Après avoir sélectionné un groupe, son nom apparaît dans l'interface. Si le message **« Aucun groupe sélectionné »** apparaît, il faut sélectionner un groupe avant d'utiliser les animations.
 
+[lss.carthographie.fr - Groupes](https://lss.carthographie.fr/groups/)
+
 ## Groupes ouverts 🌐
 
 Un groupe ouvert peut être sélectionné par tout le monde, sans être connecté au site.
