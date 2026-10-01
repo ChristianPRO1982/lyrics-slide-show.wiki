@@ -3,6 +3,8 @@
 **Lyrics Slide Show** transforme tes paroles en slides claires et prêtes à projeter… en quelques secondes.
 Parfait pour une soirée louange, une animation musicale ou un concert improvisé.
 
+[lss.carthographie.fr](https://lss.carthographie.fr/)
+
 ## Pourquoi c’est cool ?
 Tu te concentres sur la musique, pas sur la mise en page. Le texte est net, lisible de loin, et tes enchaînements restent fluides.
 Fini les bricolages sur PowerPoint, Google Slides ou Canva : ici tout est pensé pour chanter, pas pour faire des diapos.
